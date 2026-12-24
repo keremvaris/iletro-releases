@@ -27,6 +27,16 @@ Yeni sürümler uygulamanın sağ alt köşesinde görünür. **Güncelle** deme
 
 Diğer IMAP hesapları kendi parolalarıyla eklenir.
 
+## Kendi sekmelerin
+
+0.10.0 sürümünden itibaren gelen kutusunda **Önemli** ile **Diğer**'in arasına en çok 4 sekme koyabilirsin.
+
+1. **Ayarlar → Sekmeler** bölümünü aç, **Sekme ekle**'ye bas.
+2. Bir ad ver. **Kimden**, **Kime** ya da **Konu** satırını doldur. Birden çok kişi ya da sözcük için virgül koy: `ayse@firma.com, mehmet@firma.com`.
+3. **Kaydet**'e bas. Uyan konuşmalar, eskileri de, o sekmeye geçer.
+
+Birden çok satır doluysa hepsi uymalı. Sunucudaki postaların yeri değişmez. Sekmeyi silersen konuşmalar Önemli ve Diğer'e döner.
+
 ## Yapay zekâ
 
 0.8.0 sürümünden itibaren Iletro konuşmaları özetler, yanıt taslağı yazar ve yazdığın metnin tonunu düzeltir. Servisi **Ayarlar → Yapay zekâ** bölümünde sen seçersin: Claude, OpenAI, Gemini, Mistral, OpenRouter, Ollama, LM Studio ya da başka bir adres. Bir servis kurmazsan bu düğmeler görünmez, uygulamanın geri kalanı aynen çalışır.
@@ -77,6 +87,10 @@ Postan, e-posta sunucunla Mac'in arasında kalır. Parolalar macOS Anahtar Zinci
 You do this once. Allow only a copy that you downloaded from this page. New versions are offered at the bottom right of the app.
 
 For Gmail, press **Google ile giriş yap** and allow access to your mail in the browser. Google shows a warning that it has not verified the app; go on only if the app name on that page is **Iletro**. Google lets at most 100 people use an unverified app. If it refuses, use an app password. iCloud always needs one: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text that goes to an online translation or AI service you have chosen. See the [privacy policy](https://keremvaris.github.io/iletro-releases/privacy.html).
+
+### Your own tabs
+
+From version 0.10.0 you can put up to 4 tabs of your own in the inbox. Open **Ayarlar → Sekmeler** (Settings → Tabs), press **Sekme ekle**, give the tab a name and fill in the sender (**Kimden**), the recipient (**Kime**) or the subject (**Konu**). Commas separate several people or words, and one match is enough. If you fill in more than one row, all of them must match. Nothing moves on the server; if you delete the tab, its mail goes back to the two standard tabs.
 
 ### AI on your own Mac with Ollama
 
