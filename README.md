@@ -14,7 +14,7 @@ Gerekenler: Apple işlemcili (M1 veya üstü) bir Mac ve macOS 14 veya üstü.
 
 Bu izin bir kez verilir. Yalnızca bu sayfadan indirdiğin kopyaya izin ver.
 
-Yeni sürümler uygulamanın sağ alt köşesinde görünür. **Güncelle** demen yeterli. Güncellemeden sonra macOS kayıtlı parola için yeniden izin isteyebilir.
+Yeni sürümler uygulamanın sağ alt köşesinde görünür. **Güncelle** demen yeterli.
 
 ## Hesap ekleme
 
@@ -25,9 +25,42 @@ Gmail ve iCloud, normal parolan yerine bir **uygulama parolası** ister. İkisin
 
 Diğer IMAP hesapları kendi parolalarıyla eklenir.
 
+## Yapay zekâ
+
+0.8.0 sürümünden itibaren Iletro konuşmaları özetler, yanıt taslağı yazar ve yazdığın metnin tonunu düzeltir. Servisi **Ayarlar → Yapay zekâ** bölümünde sen seçersin: Claude, OpenAI, Gemini, Mistral, OpenRouter, Ollama, LM Studio ya da başka bir adres. Bir servis kurmazsan bu düğmeler görünmez, uygulamanın geri kalanı aynen çalışır.
+
+### Ollama ile ücretsiz, kendi Mac'inde
+
+Ollama, yapay zekâ modelini bilgisayarında çalıştırır. Anahtar ve ücret gerekmez, ileti metni Mac'inden çıkmaz (adı **cloud** ile biten modeller hariç).
+
+1. Ollama'yı <https://ollama.com/download> sayfasından indir, kur ve aç.
+2. **Terminal** uygulamasını aç, şu komutu yapıştırıp Enter'a bas. Yaklaşık 8 GB indirir:
+
+   ```bash
+   ollama pull gemma4:12b
+   ```
+
+3. Iletro'da **Ayarlar → Yapay zekâ** bölümünü aç. **Servis** için **Ollama (bu Mac'te)**, **Model** için **gemma4:12b** seç.
+4. Bir konuşma açıp başlığın altındaki **Özetle**'ye bas. İlk yanıt, model belleğe yüklendiği için daha uzun sürer.
+
+Bu model çalışırken 15 GB kadar bellek kullanır, bu yüzden 24 GB veya üstü bellekli bir Mac öneririz. Daha az belleğin varsa <https://ollama.com/library> sayfasından daha küçük bir model seç. Küçük modeller daha çok hata yapar.
+
+Yanıt taslağında en iyi sonucu, önce ne demek istediğini birkaç sözcükle yazınca alırsın: "15:00 olmaz, 16:30 olsun" gibi.
+
+Çeviriyi de Ollama yapsın istersen **Ayarlar → Çeviri** bölümünde **Yapay zekâ**'yı seç.
+
+Sorun çıkarsa:
+
+- **"Bu Mac'teki yapay zekâ programına ulaşılamadı"**: Ollama kapalı. Uygulamalar klasöründen aç.
+- **"Serviste yazı yazabilen bir model yok"**: 2. adımdaki komutu çalıştır, sonra **Yeniden dene**'ye bas.
+- **Özet eksik**: Mac'inde çalışan modellere konuşmanın yalnız son bölümü (yaklaşık 8.000 karakter) verilir.
+- Adı **cloud** ile biten modeller Mac'inde değil, Ollama'nın sunucularında çalışır. Metin oraya gider.
+
+Yapay zekâ yanılabilir. Yazdığını göndermeden önce oku.
+
 ## Gizlilik
 
-Postan, e-posta sunucunla Mac'in arasında kalır. Parolalar macOS Anahtar Zinciri'nde saklanır. Çeviri için Claude veya DeepL'i kendin seçersen çevrilecek metin o servise gider. "Bu Mac'te" seçeneğinde metin bilgisayarından çıkmaz. Uygulama yeni sürüm var mı diye GitHub'a sorar.
+Postan, e-posta sunucunla Mac'in arasında kalır. Parolalar macOS Anahtar Zinciri'nde saklanır. Çeviri ya da yapay zekâ için internetteki bir servisi kendin seçersen ilgili metin o servise gider. "Bu Mac'te" seçeneklerinde metin bilgisayarından çıkmaz, adı **cloud** ile biten Ollama modelleri hariç. Uygulama yeni sürüm var mı diye GitHub'a sorar.
 
 ---
 
@@ -41,4 +74,20 @@ Postan, e-posta sunucunla Mac'in arasında kalır. Parolalar macOS Anahtar Zinci
 
 You do this once. Allow only a copy that you downloaded from this page. New versions are offered at the bottom right of the app.
 
-Gmail and iCloud need an app password: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text you have translated by Claude or DeepL.
+Gmail and iCloud need an app password: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text that goes to an online translation or AI service you have chosen.
+
+### AI on your own Mac with Ollama
+
+From version 0.8.0 Iletro can summarise conversations, draft replies and change the tone of your text. With Ollama this runs on your Mac: no key, no fee, and the text does not leave it (except with models whose name ends in **cloud**).
+
+1. Install and open Ollama from <https://ollama.com/download>.
+2. In **Terminal**, run this command. It downloads about 8 GB:
+
+   ```bash
+   ollama pull gemma4:12b
+   ```
+
+3. In Iletro open **Ayarlar → Yapay zekâ** (Settings → AI). Pick **Ollama (bu Mac'te)** as **Servis** and **gemma4:12b** as **Model**.
+4. Open a conversation and click **Özetle** (Summarise) below its title. The first answer takes longer.
+
+This model uses about 15 GB of memory while it runs, so we suggest a Mac with 24 GB or more. Drafts turn out best when you first note down what you want to say. Models whose name ends in **cloud** run on Ollama's servers, not on your Mac. Claude, OpenAI, Gemini, Mistral, OpenRouter, LM Studio and custom addresses can be picked in the same place. AI makes mistakes: read a draft before you send it. Summaries are written in Turkish.
