@@ -18,7 +18,9 @@ Yeni sürümler uygulamanın sağ alt köşesinde görünür. **Güncelle** deme
 
 ## Hesap ekleme
 
-Gmail ve iCloud, normal parolan yerine bir **uygulama parolası** ister. İkisinde de önce iki adımlı doğrulama açık olmalı.
+**Gmail:** **Google ile giriş yap**'a bas, açılan tarayıcı sayfasında hesabını seç ve posta iznini onayla. Google, Iletro'yu henüz incelemediği için "Google bu uygulamayı doğrulamadı" uyarısı gösterir. Sayfadaki uygulama adı **Iletro** değilse devam etme. Doğrulanmamış uygulamalara Google en fazla 100 kişi için izin verir. Giriş kabul edilmezse aşağıdaki uygulama parolasını kullan.
+
+**iCloud** (ve istersen Gmail) normal parolan yerine bir **uygulama parolası** ister. Önce iki adımlı doğrulama açık olmalı.
 
 - Gmail: <https://myaccount.google.com/apppasswords>
 - iCloud: <https://account.apple.com> → Oturum Açma ve Güvenlik → Uygulamaya Özel Parolalar
@@ -60,7 +62,7 @@ Yapay zekâ yanılabilir. Yazdığını göndermeden önce oku.
 
 ## Gizlilik
 
-Postan, e-posta sunucunla Mac'in arasında kalır. Parolalar macOS Anahtar Zinciri'nde saklanır. Çeviri ya da yapay zekâ için internetteki bir servisi kendin seçersen ilgili metin o servise gider. "Bu Mac'te" seçeneklerinde metin bilgisayarından çıkmaz, adı **cloud** ile biten Ollama modelleri hariç. Uygulama yeni sürüm var mı diye GitHub'a sorar.
+Postan, e-posta sunucunla Mac'in arasında kalır. Parolalar macOS Anahtar Zinciri'nde saklanır. Çeviri ya da yapay zekâ için internetteki bir servisi kendin seçersen ilgili metin o servise gider. "Bu Mac'te" seçeneklerinde metin bilgisayarından çıkmaz, adı **cloud** ile biten Ollama modelleri hariç. Uygulama yeni sürüm var mı diye GitHub'a sorar. Ayrıntılar: [gizlilik metni](https://keremvaris.github.io/iletro-releases/privacy.html#tr).
 
 ---
 
@@ -74,7 +76,7 @@ Postan, e-posta sunucunla Mac'in arasında kalır. Parolalar macOS Anahtar Zinci
 
 You do this once. Allow only a copy that you downloaded from this page. New versions are offered at the bottom right of the app.
 
-Gmail and iCloud need an app password: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text that goes to an online translation or AI service you have chosen.
+For Gmail, press **Google ile giriş yap** and allow access to your mail in the browser. Google shows a warning that it has not verified the app; go on only if the app name on that page is **Iletro**. Google lets at most 100 people use an unverified app. If it refuses, use an app password. iCloud always needs one: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text that goes to an online translation or AI service you have chosen. See the [privacy policy](https://keremvaris.github.io/iletro-releases/privacy.html).
 
 ### AI on your own Mac with Ollama
 
