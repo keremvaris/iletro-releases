@@ -37,6 +37,15 @@ Diğer IMAP hesapları kendi parolalarıyla eklenir.
 
 Birden çok satır doluysa hepsi uymalı. Sunucudaki postaların yeri değişmez. Sekmeyi silersen konuşmalar Önemli ve Diğer'e döner.
 
+## Toplantı davetleri
+
+0.11.0 sürümünden itibaren toplantı daveti, iletinin üstünde bir kart olarak çıkar.
+
+1. **Kabul et**, **Belki** ya da **Reddet**'e bas. Yanıtın 10 saniye sonra yalnızca düzenleyene e-posta olarak gider. O zamana kadar **Geri al** diyebilirsin.
+2. Toplantıyı takvimine koymak için **Takvime ekle**'ye bas. Davet, Mac'inde takvim dosyalarını açan uygulamada açılır.
+
+Toplantının saati değişirse ya da toplantı iptal olursa kart bunu söyler. Iletro'nun kendi takvimi henüz yok.
+
 ## Yapay zekâ
 
 0.8.0 sürümünden itibaren Iletro konuşmaları özetler, yanıt taslağı yazar ve yazdığın metnin tonunu düzeltir. Servisi **Ayarlar → Yapay zekâ** bölümünde sen seçersin: Claude, OpenAI, Gemini, Mistral, OpenRouter, Ollama, LM Studio ya da başka bir adres. Bir servis kurmazsan bu düğmeler görünmez, uygulamanın geri kalanı aynen çalışır.
@@ -91,6 +100,10 @@ For Gmail, press **Google ile giriş yap** and allow access to your mail in the 
 ### Your own tabs
 
 From version 0.10.0 you can put up to 4 tabs of your own in the inbox. Open **Ayarlar → Sekmeler** (Settings → Tabs), press **Sekme ekle**, give the tab a name and fill in the sender (**Kimden**), the recipient (**Kime**) or the subject (**Konu**). Commas separate several people or words, and one match is enough. If you fill in more than one row, all of them must match. Nothing moves on the server; if you delete the tab, its mail goes back to the two standard tabs.
+
+### Meeting invitations
+
+From version 0.11.0 a meeting invitation shows a card above the message. Press **Kabul et** (accept), **Belki** (maybe) or **Reddet** (decline). The answer goes to the organizer only, by email, after 10 seconds in which you can take it back with **Geri al**. **Takvime ekle** opens the meeting in the app that opens calendar files on your Mac. The card also says when the time has changed or the meeting is cancelled. Iletro has no calendar of its own yet.
 
 ### AI on your own Mac with Ollama
 
