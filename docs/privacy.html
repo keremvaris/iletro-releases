@@ -14,20 +14,22 @@
 <section id="en" lang="en">
 <h1>Privacy policy</h1>
 <p class="lead">Your mail stays between your mail provider and your Mac. We run no server for Iletro, so we never receive your mail, your address or your password.</p>
-<p class="small">Applies to Iletro for macOS. Last changed: 24 December 2026.</p>
+<p class="small">Applies to Iletro for macOS. Last changed: 25 December 2026.</p>
 <h2>What Iletro uses</h2>
 <ul>
 <li><b>Your mail.</b> Messages, attachments, folders and the addresses in them, so that the app can show, search, send, move and delete mail.</li>
 <li><b>Your calendar, only if you connect it.</b> The names of your calendars and the title, place, time, organizer and your answer of the events in them, so that the app can show them. When you open one of your own events to change it, its guests and reminder are read as well.</li>
+<li><b>Your address book, only if you connect it.</b> The names, companies, email addresses and phone numbers of your contacts, so that the app can show and find them. iCloud sends whole cards, with photo, birthday and notes. Iletro does not keep or show those other parts, and leaves them as they are when you change a contact.</li>
 <li><b>Your sign-in.</b> For Google, a sign-in token that Google gives the app after you agree. Iletro never sees your Google password. For other accounts, the password or app password you type.</li>
 <li><b>Your settings.</b> Signatures, labels, rules, drafts and keys for services you add.</li>
 </ul>
 <h2>Where it is kept</h2>
-<p>Mail and settings are kept in a database in your user folder on your Mac. Iletro does not encrypt this database itself; FileVault in macOS protects it when it is on. Passwords, sign-in tokens and service keys are kept in the macOS Keychain.</p>
+<p>Mail, calendar events, contacts and settings are kept in a database in your user folder on your Mac. Iletro does not encrypt this database itself; FileVault in macOS protects it when it is on. Passwords, sign-in tokens and service keys are kept in the macOS Keychain.</p>
 <h2>When data leaves your Mac</h2>
 <ul>
 <li><b>Your mail provider.</b> To fetch, send and change your mail.</li>
 <li><b>Your calendar provider (Google or Apple), only if you connect a calendar.</b> To fetch your events, and to add, change or delete one when you ask for it. If the event has guests, their addresses go to the provider, which can send them the invitation, the change or the cancellation.</li>
+<li><b>Your address book provider (Google or Apple), only if you connect an address book.</b> To fetch your contacts, and to add, change or delete one when you ask for it. The change then also reaches your phone and other devices that use the same address book.</li>
 <li><b>A translation or AI service, only if you choose one.</b> By default translation runs on your Mac and AI features are used only when you press a button. If you choose DeepL or an AI service (Anthropic, OpenAI, Google Gemini, Mistral, OpenRouter or an address you enter), the text of the conversation or draft concerned is sent to that service, under your own key and its terms. If you choose such a service for translation, foreign conversations can be sent to it when you open them, without a further question. You can switch this off in the settings. With Ollama the text stays on your Mac, except for models whose name ends in “cloud”.</li>
 <li><b>Images in mail.</b> When you allow remote images, they are loaded from the sender’s server, which can then see your IP address and that the message was opened.</li>
 <li><b>Leaving a newsletter.</b> When you ask to unsubscribe, Iletro sends the request to the address given by the sender.</li>
@@ -37,12 +39,14 @@
 <h2>Google user data</h2>
 <p>Iletro asks for the Gmail permission <code>https://mail.google.com/</code>. It is used only to show, search, send, organise and delete your mail in the app.</p>
 <p>If you connect a Google calendar, Iletro also asks for <code>https://www.googleapis.com/auth/calendar.readonly</code> and <code>https://www.googleapis.com/auth/calendar.events</code>. The first is used only to show your calendars and events in the app, the second only to add, change or delete an event when you ask for it. If you do not connect a calendar, these are not asked for.</p>
+<p>If you connect a Google address book, Iletro also asks for <code>https://www.googleapis.com/auth/contacts</code>. It is used only to show your contacts in the app, and to add, change or delete one when you ask for it. If you do not connect an address book, it is not asked for.</p>
 <p>Iletro’s use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-<p>Gmail and Google Calendar data is not used for advertising and not used by us to train AI models. No person working on Iletro can read it. Mail goes to a translation or AI service only if you set one up, as described above.</p>
+<p>Gmail, Google Calendar and Google Contacts data is not used for advertising and not used by us to train AI models. No person working on Iletro can read it. Mail goes to a translation or AI service only if you set one up, as described above.</p>
 <h2>Deleting your data</h2>
 <ul>
-<li>Remove the account in Iletro’s settings. This deletes its mail from your Mac and its sign-in from the Keychain. Mail on the server stays.</li>
+<li>Remove the account in Iletro’s settings. This deletes its mail, calendar events and contacts from your Mac and its sign-in from the Keychain. What is on the server stays.</li>
 <li>Disconnect the calendar on the Calendar page. This deletes its events from your Mac. The events at Google or Apple stay.</li>
+<li>Disconnect the address book on the Contacts page. This deletes its contacts from your Mac. The contacts at Google or Apple stay.</li>
 <li>Take back the Google permission at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Removing the account in Iletro does not do this for you.</li>
 </ul>
 <h2>Changes and contact</h2>
@@ -51,20 +55,22 @@
 <section id="tr" lang="tr">
 <h1>Gizlilik metni</h1>
 <p class="lead">Postan, e-posta sağlayıcınla Mac’in arasında kalır. Iletro için bir sunucu işletmiyoruz, bu yüzden postan, adresin ya da parolan bize hiç ulaşmaz.</p>
-<p class="small">macOS için Iletro’yu kapsar. Son değişiklik: 24 Aralık 2026.</p>
+<p class="small">macOS için Iletro’yu kapsar. Son değişiklik: 25 Aralık 2026.</p>
 <h2>Iletro neleri kullanır</h2>
 <ul>
 <li><b>Postan.</b> İletiler, ekler, klasörler ve içlerindeki adresler. Uygulama bunlarla postayı gösterir, arar, gönderir, taşır ve siler.</li>
 <li><b>Takvimin, yalnızca bağlarsan.</b> Takvimlerinin adları ve içlerindeki etkinliklerin başlığı, yeri, saati, düzenleyeni ve verdiğin yanıt. Uygulama bunları göstermek için kullanır. Kendi etkinliğini değiştirmek için açtığında davetlileri ve hatırlatması da okunur.</li>
+<li><b>Rehberin, yalnızca bağlarsan.</b> Kişilerinin adı, şirketi, e-posta adresleri ve telefon numaraları. Uygulama bunları göstermek ve aramak için kullanır. iCloud kartların tamamını gönderir; fotoğraf, doğum günü ve notlar da içindedir. Iletro bu öteki bilgileri saklamaz ve göstermez, bir kişiyi değiştirdiğinde de olduğu gibi bırakır.</li>
 <li><b>Girişin.</b> Google’da, sen onayladıktan sonra Google’ın verdiği giriş anahtarı. Iletro Google parolanı hiç görmez. Diğer hesaplarda, yazdığın parola ya da uygulama parolası.</li>
 <li><b>Ayarların.</b> İmzalar, etiketler, kurallar, taslaklar ve eklediğin servislerin anahtarları.</li>
 </ul>
 <h2>Nerede durur</h2>
-<p>Posta ve ayarlar, Mac’inde kullanıcı klasöründeki bir veritabanında durur. Iletro bu veritabanını kendisi şifrelemez; açıksa macOS’in FileVault özelliği korur. Parolalar, giriş anahtarları ve servis anahtarları macOS Anahtar Zinciri’nde saklanır.</p>
+<p>Posta, takvim etkinlikleri, kişiler ve ayarlar, Mac’inde kullanıcı klasöründeki bir veritabanında durur. Iletro bu veritabanını kendisi şifrelemez; açıksa macOS’in FileVault özelliği korur. Parolalar, giriş anahtarları ve servis anahtarları macOS Anahtar Zinciri’nde saklanır.</p>
 <h2>Veri Mac’inden ne zaman çıkar</h2>
 <ul>
 <li><b>E-posta sağlayıcın.</b> Postanı almak, göndermek ve değiştirmek için.</li>
 <li><b>Takvim sağlayıcın (Google ya da Apple), yalnızca takvim bağlarsan.</b> Etkinliklerini almak ve sen istediğinde etkinlik eklemek, değiştirmek ya da silmek için. Etkinliğin davetlileri varsa adresleri sağlayıcıya gider; sağlayıcı onlara daveti, değişikliği ya da iptali gönderebilir.</li>
+<li><b>Rehber sağlayıcın (Google ya da Apple), yalnızca rehber bağlarsan.</b> Kişilerini almak ve sen istediğinde kişi eklemek, değiştirmek ya da silmek için. Değişiklik, aynı rehberi kullanan telefonuna ve öteki cihazlarına da gider.</li>
 <li><b>Çeviri ya da yapay zekâ servisi, yalnızca sen seçersen.</b> Başlangıçta çeviri Mac’inde yapılır, yapay zekâ yalnızca düğmesine basınca çalışır. DeepL’i ya da bir yapay zekâ servisini (Anthropic, OpenAI, Google Gemini, Mistral, OpenRouter ya da yazdığın bir adres) seçersen ilgili konuşmanın ya da taslağın metni, senin anahtarınla ve o servisin koşullarıyla oraya gider. Çeviri için böyle bir servis seçersen yabancı dildeki konuşmalar açtığında ayrıca sorulmadan gönderilebilir. Bunu ayarlardan kapatabilirsin. Ollama’da metin Mac’inde kalır, adı “cloud” ile biten modeller hariç.</li>
 <li><b>Postadaki görseller.</b> Uzaktaki görsellere izin verince gönderenin sunucusundan yüklenirler. O sunucu IP adresini ve iletinin açıldığını görebilir.</li>
 <li><b>Bültenden çıkma.</b> Çıkmak istediğinde Iletro isteği gönderenin verdiği adrese yollar.</li>
@@ -74,12 +80,14 @@
 <h2>Google kullanıcı verileri</h2>
 <p>Iletro, Gmail’in <code>https://mail.google.com/</code> iznini ister. Bu izin yalnızca postanı uygulamada göstermek, aramak, göndermek, düzenlemek ve silmek için kullanılır.</p>
 <p>Google takvimi bağlarsan Iletro ayrıca <code>https://www.googleapis.com/auth/calendar.readonly</code> ve <code>https://www.googleapis.com/auth/calendar.events</code> izinlerini ister. İlki yalnızca takvimlerini ve etkinliklerini uygulamada göstermek, ikincisi yalnızca sen istediğinde etkinlik eklemek, değiştirmek ya da silmek için kullanılır. Takvim bağlamazsan bu izinler istenmez.</p>
+<p>Google rehberini bağlarsan Iletro ayrıca <code>https://www.googleapis.com/auth/contacts</code> iznini ister. Bu izin yalnızca kişilerini uygulamada göstermek ve sen istediğinde kişi eklemek, değiştirmek ya da silmek için kullanılır. Rehber bağlamazsan bu izin istenmez.</p>
 <p>Iletro, Google API’lerinden aldığı bilgileri kullanırken ve başka bir uygulamaya aktarırken, Sınırlı Kullanım koşulları dahil <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verileri Politikası</a>’na uyar.</p>
-<p>Gmail ve Google Takvim verileri reklam için kullanılmaz, bizim tarafımızdan yapay zekâ eğitmek için kullanılmaz. Iletro üzerinde çalışan hiç kimse bu verileri okuyamaz. Yukarıda anlatıldığı gibi posta, yalnızca sen kurarsan bir çeviri ya da yapay zekâ servisine gider.</p>
+<p>Gmail, Google Takvim ve Google Kişiler verileri reklam için kullanılmaz, bizim tarafımızdan yapay zekâ eğitmek için kullanılmaz. Iletro üzerinde çalışan hiç kimse bu verileri okuyamaz. Yukarıda anlatıldığı gibi posta, yalnızca sen kurarsan bir çeviri ya da yapay zekâ servisine gider.</p>
 <h2>Verilerini silme</h2>
 <ul>
-<li>Hesabı Iletro’nun ayarlarından kaldır. Postası Mac’inden, girişi Anahtar Zinciri’nden silinir. Sunucudaki posta kalır.</li>
+<li>Hesabı Iletro’nun ayarlarından kaldır. Postası, takvim etkinlikleri ve kişileri Mac’inden, girişi Anahtar Zinciri’nden silinir. Sunucudakiler kalır.</li>
 <li>Takvimin bağlantısını Takvim sayfasında kes. Etkinlikleri Mac’inden silinir. Google’daki ya da Apple’daki etkinlikler kalır.</li>
+<li>Rehberin bağlantısını Kişiler sayfasında kes. Kişileri Mac’inden silinir. Google’daki ya da Apple’daki kişiler kalır.</li>
 <li>Google iznini <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> adresinden geri al. Hesabı Iletro’dan kaldırmak bunu senin yerine yapmaz.</li>
 </ul>
 <h2>Değişiklikler ve iletişim</h2>
