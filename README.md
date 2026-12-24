@@ -56,6 +56,16 @@ Toplantının saati değişirse ya da toplantı iptal olursa kart bunu söyler.
 
 Davetli eklersen daveti Google ya da iCloud hemen gönderir, bu geri alınamaz. Başkasının açtığı etkinlikler değiştirilemez. Tekrarlanan etkinliklerde yalnızca tek bir gün değişir ya da silinir, o da yalnızca Google'da. Hatırlatmayı Iletro değil, telefonun ve takvim uygulaman gösterir. Gmail'i uygulama parolasıyla eklediysen takvim için hesabı kaldırıp **Google ile giriş yap** ile yeniden ekle.
 
+## Kişiler
+
+0.13.0 sürümünden itibaren Google ve iCloud rehberini Iletro'da görür ve düzenlersin. Yazıştığın kişiler, rehber bağlamadan da listededir.
+
+1. Sol menüde **Kişiler**'i aç, hesabının yanında **Rehberi bağla**'ya bas.
+2. Google hesabında tarayıcı açılır. Posta, takvim ve kişiler izinlerinin kutucuklarını işaretle. iCloud için yeni bir giriş gerekmez.
+3. Aramanın yanındaki **+** ile kişi ekle. Bir kişiyi açınca **Değiştir** ve **Sil** çıkar. Rehberinde olmayan biri için **Rehbere ekle**'ye bas.
+
+Değişiklik telefonundaki rehbere de gider. Silinen kişiyi Iletro geri getiremez. Fotoğraflar, gruplar ve başka IMAP hesaplarının rehberleri henüz yok. Gmail'i uygulama parolasıyla eklediysen rehber için hesabı kaldırıp **Google ile giriş yap** ile yeniden ekle.
+
 ## Yapay zekâ
 
 0.8.0 sürümünden itibaren Iletro konuşmaları özetler, yanıt taslağı yazar ve yazdığın metnin tonunu düzeltir. Servisi **Ayarlar → Yapay zekâ** bölümünde sen seçersin: Claude, OpenAI, Gemini, Mistral, OpenRouter, Ollama, LM Studio ya da başka bir adres. Bir servis kurmazsan bu düğmeler görünmez, uygulamanın geri kalanı aynen çalışır.
@@ -120,6 +130,12 @@ From version 0.11.0 a meeting invitation shows a card above the message. Press *
 From version 0.12.0 you can see and edit your Google and iCloud calendars. Open **Takvim** (Calendar) in the menu on the left and press **Takvimi bağla** (connect the calendar) next to the account. For Google a browser page opens; tick the calendar permissions too. **Yeni toplantı** adds an event. Click an event for **Değiştir** (change) and **Sil** (delete).
 
 If you add guests, Google or iCloud sends the invitations at once, and this cannot be undone. Events made by others cannot be changed. Of a repeating event only a single day can be changed or deleted, and only with Google. Reminders are shown by your phone and calendar app, not by Iletro. A Gmail account added with an app password has to be removed and added again with **Google ile giriş yap** first.
+
+### Contacts
+
+From version 0.13.0 you can see and edit your Google and iCloud contacts. People you write with are listed without connecting anything. Open **Kişiler** (Contacts) in the menu on the left and press **Rehberi bağla** (connect the address book) next to the account. For Google a browser page opens; tick the mail, calendar and contacts permissions. **+** next to the search adds a person. Open a person for **Değiştir** (change) and **Sil** (delete), or **Rehbere ekle** (add to the address book).
+
+A change also reaches the address book on your phone. Iletro cannot bring back a deleted person. Photos, groups and address books of other IMAP accounts are not there yet. A Gmail account added with an app password has to be removed and added again with **Google ile giriş yap** first.
 
 ### AI on your own Mac with Ollama
 
