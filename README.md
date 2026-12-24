@@ -66,6 +66,16 @@ Davetli eklersen daveti Google ya da iCloud hemen gönderir, bu geri alınamaz. 
 
 Değişiklik telefonundaki rehbere de gider. Silinen kişiyi Iletro geri getiremez. Fotoğraflar, gruplar ve başka IMAP hesaplarının rehberleri henüz yok. Gmail'i uygulama parolasıyla eklediysen rehber için hesabı kaldırıp **Google ile giriş yap** ile yeniden ekle.
 
+## Notlar
+
+0.14.0 sürümünden itibaren Iletro'da not tutabilirsin.
+
+1. Sol menüde **Notlar**'ı aç, aramanın yanındaki **+** ile yeni not yaz. Not kendiliğinden kaydedilir.
+2. Bir konuşmaya not eklemek için konuşmayı aç, üstteki **Not** düğmesine ya da **O** tuşuna bas. Not iletilerin üstünde durur, yalnızca sen görürsün, yanıta eklenmez.
+3. **İletiye çevir**, notun metniyle yeni bir ileti açar. Göndermek sana kalır.
+
+Notlar yalnızca bu Mac'tedir: telefonuna gitmez, başka yerde kopyası yoktur. Mac'ini yedeklemiyorsan önemli notları başka yerde de sakla. Hesabı kaldırmak notları silmez. Görsel, dosya ve klasör henüz yok.
+
 ## Yapay zekâ
 
 0.8.0 sürümünden itibaren Iletro konuşmaları özetler, yanıt taslağı yazar ve yazdığın metnin tonunu düzeltir. Servisi **Ayarlar → Yapay zekâ** bölümünde sen seçersin: Claude, OpenAI, Gemini, Mistral, OpenRouter, Ollama, LM Studio ya da başka bir adres. Bir servis kurmazsan bu düğmeler görünmez, uygulamanın geri kalanı aynen çalışır.
@@ -136,6 +146,12 @@ If you add guests, Google or iCloud sends the invitations at once, and this cann
 From version 0.13.0 you can see and edit your Google and iCloud contacts. People you write with are listed without connecting anything. Open **Kişiler** (Contacts) in the menu on the left and press **Rehberi bağla** (connect the address book) next to the account. For Google a browser page opens; tick the mail, calendar and contacts permissions. **+** next to the search adds a person. Open a person for **Değiştir** (change) and **Sil** (delete), or **Rehbere ekle** (add to the address book).
 
 A change also reaches the address book on your phone. Iletro cannot bring back a deleted person. Photos, groups and address books of other IMAP accounts are not there yet. A Gmail account added with an app password has to be removed and added again with **Google ile giriş yap** first.
+
+### Notes
+
+From version 0.14.0 you can keep notes. Open **Notlar** (Notes) in the menu on the left and press **+** next to the search. A note saves itself. To put a note on a conversation, open it and press **Not** or the **O** key: the note stands above the messages, only you see it, and it is not added to a reply. **İletiye çevir** (turn into a message) opens a new message with the text of the note; sending it is up to you.
+
+Notes are on this Mac only: they do not go to your phone and there is no copy elsewhere. If you do not back up your Mac, keep important notes in another place too. Removing an account does not delete notes. Images, files and folders are not there yet.
 
 ### AI on your own Mac with Ollama
 
