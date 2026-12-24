@@ -44,7 +44,17 @@ Birden çok satır doluysa hepsi uymalı. Sunucudaki postaların yeri değişmez
 1. **Kabul et**, **Belki** ya da **Reddet**'e bas. Yanıtın 10 saniye sonra yalnızca düzenleyene e-posta olarak gider. O zamana kadar **Geri al** diyebilirsin.
 2. Toplantıyı takvimine koymak için **Takvime ekle**'ye bas. Davet, Mac'inde takvim dosyalarını açan uygulamada açılır.
 
-Toplantının saati değişirse ya da toplantı iptal olursa kart bunu söyler. Iletro'nun kendi takvimi henüz yok.
+Toplantının saati değişirse ya da toplantı iptal olursa kart bunu söyler.
+
+## Takvim
+
+0.12.0 sürümünden itibaren Google ve iCloud takvimlerini Iletro'da görür ve düzenlersin.
+
+1. Sol menüde **Takvim**'i aç, hesabının yanında **Takvimi bağla**'ya bas.
+2. Google hesabında tarayıcı açılır. Takvim izinlerinin kutucuklarını da işaretle. iCloud için yeni bir giriş gerekmez.
+3. **Yeni toplantı** ile etkinlik ekle. Var olan bir etkinliğe tıklayınca **Değiştir** ve **Sil** çıkar.
+
+Davetli eklersen daveti Google ya da iCloud hemen gönderir, bu geri alınamaz. Başkasının açtığı etkinlikler değiştirilemez. Tekrarlanan etkinliklerde yalnızca tek bir gün değişir ya da silinir, o da yalnızca Google'da. Hatırlatmayı Iletro değil, telefonun ve takvim uygulaman gösterir. Gmail'i uygulama parolasıyla eklediysen takvim için hesabı kaldırıp **Google ile giriş yap** ile yeniden ekle.
 
 ## Yapay zekâ
 
@@ -103,7 +113,13 @@ From version 0.10.0 you can put up to 4 tabs of your own in the inbox. Open **Ay
 
 ### Meeting invitations
 
-From version 0.11.0 a meeting invitation shows a card above the message. Press **Kabul et** (accept), **Belki** (maybe) or **Reddet** (decline). The answer goes to the organizer only, by email, after 10 seconds in which you can take it back with **Geri al**. **Takvime ekle** opens the meeting in the app that opens calendar files on your Mac. The card also says when the time has changed or the meeting is cancelled. Iletro has no calendar of its own yet.
+From version 0.11.0 a meeting invitation shows a card above the message. Press **Kabul et** (accept), **Belki** (maybe) or **Reddet** (decline). The answer goes to the organizer only, by email, after 10 seconds in which you can take it back with **Geri al**. **Takvime ekle** opens the meeting in the app that opens calendar files on your Mac. The card also says when the time has changed or the meeting is cancelled.
+
+### Calendar
+
+From version 0.12.0 you can see and edit your Google and iCloud calendars. Open **Takvim** (Calendar) in the menu on the left and press **Takvimi bağla** (connect the calendar) next to the account. For Google a browser page opens; tick the calendar permissions too. **Yeni toplantı** adds an event. Click an event for **Değiştir** (change) and **Sil** (delete).
+
+If you add guests, Google or iCloud sends the invitations at once, and this cannot be undone. Events made by others cannot be changed. Of a repeating event only a single day can be changed or deleted, and only with Google. Reminders are shown by your phone and calendar app, not by Iletro. A Gmail account added with an app password has to be removed and added again with **Google ile giriş yap** first.
 
 ### AI on your own Mac with Ollama
 
