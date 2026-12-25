@@ -121,6 +121,14 @@ Davetli eklersen daveti Google ya da iCloud hemen gönderir, bu geri alınamaz. 
 
 **İş arkadaşlarının takvimi:** 0.20.0 sürümünden itibaren Google takviminde **Kişi ekle**'ye basıp en çok 5 kişinin adresini yazabilirsin. Sana ya da şirketine açık olan takvimler kendi haftanın yanında görünür. Bazılarında yalnızca **Dolu** yazar. Bu etkinlikler Mac'inde saklanmaz.
 
+**Uygun zaman bul:** 0.22.0 sürümünden itibaren, takvimini bağladığın bir Google hesabı varsa Iletro herkese uyan saati önerir.
+
+1. Takvimde seçtiğin kişilerin altındaki **Toplantı ayarla**'ya bas ya da yeni toplantıya davetlileri kendin yaz.
+2. **Uygun zaman bul**'a bas. Seçtiğin günden başlayan 14 günde, hafta içi 09:00 ile 18:00 arasında en çok 5 saat çıkar.
+3. Birine bas, gün ve saat dolar. **Kaydet ve davet gönder**'e basana kadar kimseye haber gitmez.
+
+Takvimi sana açık olmayan davetlinin adı yazılır, o kişi hesaba katılmaz. En çok 10 davetlinin takvimine bakılır.
+
 ## Kişiler
 
 0.13.0 sürümünden itibaren Google ve iCloud rehberini Iletro'da görür ve düzenlersin. Yazıştığın kişiler, rehber bağlamadan da listededir.
@@ -273,6 +281,14 @@ From version 0.12.0 you can see and edit your Google and iCloud calendars. Open 
 If you add guests, Google or iCloud sends the invitations at once, and this cannot be undone. Events made by others cannot be changed. Of a repeating event only a single day can be changed or deleted, and only with Google. Reminders are shown by your phone and calendar app, not by Iletro. A Gmail account added with an app password has to be removed and added again with **Sign in with Google** first.
 
 **Calendars of colleagues:** from version 0.20.0 you can press **Add person** with a Google calendar and enter the addresses of up to 5 people. Calendars that are open to you or your company appear beside your own week. Some only say **Busy**. These events are not stored on your Mac.
+
+**Find a time:** from version 0.22.0 Iletro suggests times that suit everyone, if you have connected the calendar of a Google account.
+
+1. Press **Set up a meeting** below the people you chose in the calendar, or type the guests into a new meeting yourself.
+2. Press **Find a time**. You get up to 5 times in the 14 days from the day you picked, Monday to Friday between 09:00 and 18:00.
+3. Press one to fill in the day and the time. Nobody is told before you press **Save and invite**.
+
+Guests whose calendar is not open to you are named and not counted. The calendars of up to 10 guests are looked at.
 
 ### Contacts
 
