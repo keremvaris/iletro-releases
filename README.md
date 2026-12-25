@@ -16,6 +16,8 @@ Bu izin bir kez verilir. Yalnızca bu sayfadan indirdiğin kopyaya izin ver.
 
 Yeni sürümler uygulamanın sağ alt köşesinde görünür. **Güncelle** demen yeterli.
 
+**"Read-only file system" hatası ya da "Iletro buradan güncellenemez" uyarısı:** Iletro, Uygulamalar klasöründen açılmamış. Iletro'yu kapat, Finder'da **Uygulamalar** klasörüne sürükle ve oradan aç. Hesapların ve ayarların yerinde kalır.
+
 ## Hesap ekleme
 
 **Gmail:** **Google ile giriş yap**'a bas, açılan tarayıcı sayfasında hesabını seç ve posta iznini onayla. Google, Iletro'yu henüz incelemediği için "Google bu uygulamayı doğrulamadı" uyarısı gösterir. Sayfadaki uygulama adı **Iletro** değilse devam etme. Doğrulanmamış uygulamalara Google en fazla 100 kişi için izin verir. Giriş kabul edilmezse aşağıdaki uygulama parolasını kullan.
@@ -50,6 +52,18 @@ Birden çok satır doluysa hepsi uymalı. Sunucudaki postaların yeri değişmez
 2. Toplantıyı takvimine koymak için **Takvime ekle**'ye bas. Davet, Mac'inde takvim dosyalarını açan uygulamada açılır.
 
 Toplantının saati değişirse ya da toplantı iptal olursa kart bunu söyler.
+
+### Toplantılarım
+
+0.17.0 sürümünden itibaren sol menüdeki **Toplantılarım** sayfası, postayla gelen toplantıları tek listede gösterir. En yakın toplantı en üsttedir.
+
+- **Katıl**, Zoom, Teams, Meet ve Webex toplantılarında çıkar ve bağlantıyı tarayıcında açar.
+- Saati belli olmayan, yalnızca bağlantı içeren iletiler en altta 30 gün durur.
+- Satırda **Gönderen**, **Yenisini gönderen** ya da **İptali gönderen** yazıyorsa o iletiyi toplantıyı düzenleyen kişi göndermemiştir. Tanımadığın bir adresse katılmadan önce düzenleyene sor.
+
+## İmza
+
+**Ayarlar → Hesaplar** bölümünde hesabının altındaki **İmza ekle**'ye bas. 0.17.0 sürümünden itibaren imzana resim ve SVG logo ekleyebilir, boyutunu kaydırarak ayarlayabilirsin.
 
 ## Takvim
 
@@ -139,6 +153,8 @@ Postan, e-posta sunucunla Mac'in arasında kalır. Parolalar macOS Anahtar Zinci
 
 You do this once. Allow only a copy that you downloaded from this page. New versions are offered at the bottom right of the app.
 
+If an update fails with "Read-only file system", or Iletro says that it can't be updated from here, it was not opened from the Applications folder. Quit Iletro, drag it to **Applications** in Finder and open it from there. Your accounts and settings stay.
+
 For Gmail, press **Sign in with Google** and allow access to your mail in the browser. Google shows a warning that it has not verified the app; go on only if the app name on that page is **Iletro**. Google lets at most 100 people use an unverified app. If it refuses, use an app password. iCloud always needs one: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text that goes to an online translation or AI service you have chosen. See the [privacy policy](https://keremvaris.github.io/iletro-releases/privacy.html).
 
 ### Languages
@@ -153,6 +169,12 @@ From version 0.10.0 you can put up to 4 tabs of your own in the inbox. Open **Se
 ### Meeting invitations
 
 From version 0.11.0 a meeting invitation shows a card above the message. Press **Accept**, **Maybe** or **Decline**. The answer goes to the organizer only, by email, after 10 seconds in which you can take it back with **Undo**. **Add to Calendar** opens the meeting in the app that opens calendar files on your Mac. The card also says when the time has changed or the meeting is canceled.
+
+From version 0.17.0 the page **My meetings** in the menu on the left lists the meetings from your mail, the next one first. **Join** is shown for Zoom, Teams, Meet and Webex and opens the link in your browser. Messages with only a link and no time stay at the bottom for 30 days. If a row says **Sent by**, **Newer version from** or **Canceled by**, that message did not come from the organizer. If you don't know the address, ask the organizer before you join.
+
+### Signature
+
+Press **Add signature** under your account in **Settings → Accounts**. From version 0.17.0 you can add a picture or an SVG logo and size it with a slider.
 
 ### Calendar
 
