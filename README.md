@@ -42,7 +42,15 @@ Hesap ekleyince önce son iletiler gelir. 0.19.0 sürümünden itibaren eski ile
 
 0.20.0 sürümünden itibaren sunucuda açtığın klasörler ve Gmail etiketlerin sol menüde, hesabının altında görünür. Hesabın yanındaki ok klasörlerini açıp kapatır.
 
-Yalnızca bu klasörlerde duran iletiler gelen kutusuna karışmaz, aramada çıkar. İletileri bu klasörlere taşıma henüz yok.
+Yalnızca bu klasörlerde duran iletiler gelen kutusuna karışmaz, aramada çıkar.
+
+0.21.0 sürümünden itibaren iletileri bu klasörlere taşıyabilirsin:
+
+- Konuşmayı seç, **V**'ye bas, klasörün adını yaz ve Enter'a bas. Sağ tık menüsündeki **Klasöre taşı…** ve üstteki klasör düğmesi de aynı işi görür.
+- **Geri al** ile vazgeçebilirsin.
+- Kurallar ve hızlı işlemler de iletiyi klasöre taşıyabilir. Bir kural yalnızca klasörün bulunduğu hesabın postasına uygulanır.
+- Bir ileti yalnızca kendi hesabının klasörlerine taşınır. Yeni klasörü sunucuda, örneğin Gmail'in web sayfasında açarsın.
+- Taşıma sunucuda da yapılır, telefonunda da öyle görünür.
 
 ## Bildirimler ve sessiz mod
 
@@ -211,7 +219,15 @@ Messages are stored on your Mac with their attachments, so they take as much spa
 
 ### Your own folders
 
-From version 0.20.0 the folders you made on the server and your Gmail labels appear under your account in the menu on the left. The arrow next to an account folds its folders. Mail that is only in such a folder stays out of the inbox and is found by search. Moving mail into these folders is not possible yet.
+From version 0.20.0 the folders you made on the server and your Gmail labels appear under your account in the menu on the left. The arrow next to an account folds its folders. Mail that is only in such a folder stays out of the inbox and is found by search.
+
+From version 0.21.0 you can move mail into these folders:
+
+- Pick a conversation, press **V**, type the name of the folder and press Enter. **Move to folder…** in the right-click menu and the folder button at the top do the same.
+- **Undo** takes it back.
+- Rules and quick actions can move mail into a folder too. Such a rule only looks at mail of the account that has the folder.
+- Mail moves only into folders of its own account. You make a new folder on the server, for example on the Gmail website.
+- The move is made on the server as well, so your phone shows it too.
 
 ### Notifications and quiet mode
 
