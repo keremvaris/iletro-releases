@@ -42,6 +42,8 @@ Hesap ekleyince önce son iletiler gelir. 0.19.0 sürümünden itibaren eski ile
 
 0.20.0 sürümünden itibaren sunucuda açtığın klasörler ve Gmail etiketlerin sol menüde, hesabının altında görünür. Hesabın yanındaki ok klasörlerini açıp kapatır.
 
+0.24.0 sürümünden itibaren menünün üst listesini de kısaltabilirsin: listenin altındaki **Daha az**'a bas. **Gelen kutusu** ve açık sayfa kalır, bekleyen taslağın varsa **Taslaklar** da görünür. **Daha fazla** hepsini geri getirir.
+
 Yalnızca bu klasörlerde duran iletiler gelen kutusuna karışmaz, aramada çıkar.
 
 0.21.0 sürümünden itibaren iletileri bu klasörlere taşıyabilirsin:
@@ -154,6 +156,7 @@ Notlar yalnızca bu Mac'tedir: telefonuna gitmez, başka yerde kopyası yoktur. 
 Kurallarını **Ayarlar → Kurallar** bölümünde kurarsın. 0.18.0 sürümünden itibaren:
 
 - Bir satıra virgülle birden çok kişi ya da sözcük yazabilirsin, biri uyarsa yeter. Eskiden virgüllü yazdığın kurallar da artık böyle okunur, bir göz at.
+- 0.24.0 sürümünden itibaren **Kural ekle**'ye basınca **Örnek** listesinden hazır bir kural seçebilirsin. Form dolar, istediğini değiştirip kaydedersin.
 - **Eski iletilere uygula**, kuralı gelen kutundaki iletilere uygular. Önce kaç iletiye uyduğunu söyler. Yaptığını **Geri al** ile geri alabilirsin.
 - Bir iletiye sağ tıklayıp **Bu gönderenden kural oluştur**'u seç, form adresle dolu açılır.
 
@@ -241,6 +244,8 @@ Messages are stored on your Mac with their attachments, so they take as much spa
 
 From version 0.20.0 the folders you made on the server and your Gmail labels appear under your account in the menu on the left. The arrow next to an account folds its folders. Mail that is only in such a folder stays out of the inbox and is found by search.
 
+From version 0.24.0 you can shorten the top list of that menu too: press **Less** below it. The inbox and the open page stay, and **Drafts** too if any are waiting. **More** brings everything back.
+
 From version 0.21.0 you can move mail into these folders:
 
 - Pick a conversation, press **V**, type the name of the folder and press Enter. **Move to folder…** in the right-click menu and the folder button at the top do the same.
@@ -279,6 +284,8 @@ From version 0.18.0 the meetings of your connected calendars are listed too: eve
 From version 0.19.0, if Read AI mails you its meeting reports, the summary appears below the past meeting.
 
 ### Rules
+
+From version 0.24.0 you can start from a ready-made rule: press **Add rule** and choose one from **Example**. It fills in the form, which you can change before you save it.
 
 From version 0.18.0 a row of a rule can have several people or words separated by commas; any one is enough. Rules you wrote with a comma before are now read this way too, so have a look at them. **Apply to old messages** uses a rule on the messages in your inbox: it first says how many fit, and **Undo** takes it back. Right-click a message and choose **Create a rule for this sender** to open the form with the address filled in.
 
