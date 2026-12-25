@@ -33,7 +33,8 @@ Diğer IMAP hesapları kendi parolalarıyla eklenir.
 
 Hesap ekleyince önce son iletiler gelir. 0.19.0 sürümünden itibaren eski iletiler de arka planda, en yeniden eskiye doğru iner. Listenin altında kaç ileti olduğu ve kaçının daha ineceği yazar.
 
-- İletiler ekleriyle birlikte Mac'ine iner, yani posta kutun kadar yer kaplar.
+- İletiler Mac'ine iner. 0.25.0 sürümünden itibaren 1 MB'ı aşan ekler, sen açana, kaydedene ya da iletene kadar sunucuda bekler. Yanlarında bulut simgesi durur. İlk açışta internet gerekir, sonra Mac'inde kalırlar.
+- Bütün ekler iletiyle birlikte insin istersen **Ayarlar → Eşitleme → Büyük ekler**'den değiştir. Önceden inmiş ekler yerinde kalır.
 - **Ayarlar → Eşitleme** bölümünde ne kadar eskiye gidileceğini, eski iletiler için günlük sınırı, diskte boş bırakılacak yeri ve yeni postanın ne sıklıkla denetleneceğini seç. Süreyi kısaltmak inmiş iletileri silmez.
 - Aynı yerde eski iletilerin inmesini duraklatabilirsin.
 - Büyük bir kutunun inmesi günler sürebilir. Gmail, günde 2,5 GB'ı aşan hesabı bir süreliğine kapatır.
@@ -238,7 +239,7 @@ For Gmail, press **Sign in with Google** and allow access to your mail in the br
 
 After you add an account the latest mail comes first. From version 0.19.0 older mail downloads in the background too, newest first. Below the list you see how many messages there are and how many are still to come.
 
-Messages are stored on your Mac with their attachments, so they take as much space as your mailbox. In **Settings → Syncing** choose how far back to go, the daily limit for older mail, the disk space to keep free and how often to check for new mail. A shorter time does not delete mail already on your Mac. You can also pause older mail there. A large mailbox can take days, because Gmail blocks an account for a while when it goes over 2.5 GB a day.
+Messages are stored on your Mac. From version 0.25.0, attachments over 1 MB stay on the server until you open, save or forward them, and show a cloud. The first time needs internet, then they stay on your Mac. To download every attachment with its message, change **Settings → Syncing → Large attachments**. Attachments already on your Mac stay there. In **Settings → Syncing** choose how far back to go, the daily limit for older mail, the disk space to keep free and how often to check for new mail. A shorter time does not delete mail already on your Mac. You can also pause older mail there. A large mailbox can take days, because Gmail blocks an account for a while when it goes over 2.5 GB a day.
 
 ### Your own folders
 
