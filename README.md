@@ -27,6 +27,11 @@ Yeni sürümler uygulamanın sağ alt köşesinde görünür. **Güncelle** deme
 
 Diğer IMAP hesapları kendi parolalarıyla eklenir.
 
+## Diller
+
+- **Uygulamanın dili:** Iletro, Mac'in Türkçe ise Türkçe, değilse İngilizce açılır. 0.16.0'dan önce kullanıyorsan Türkçe kalır. **Ayarlar → Görünüm ve okuma → Dil** bölümünden **Sistemle aynı**, **Türkçe** ya da **English** seçebilirsin. Yabancı iletiler bu dile çevrilir.
+- **Yazdığın iletinin dili:** 0.16.0 sürümünden itibaren yazma penceresinde **Dil** satırı var. Bir dil seç, kendi dilinde yaz; Iletro çeviriyi gösterir ve o dilde gönderir. Yanıtta karşı tarafın dili seçili gelir.
+
 ## Kendi sekmelerin
 
 0.10.0 sürümünden itibaren gelen kutusunda **Önemli** ile **Diğer**'in arasına en çok 4 sekme koyabilirsin.
@@ -126,7 +131,7 @@ Postan, e-posta sunucunla Mac'in arasında kalır. Parolalar macOS Anahtar Zinci
 
 ## English
 
-**[Download the latest version](https://github.com/keremvaris/iletro-releases/releases/latest)** (the `Iletro-….dmg` file). Needs a Mac with Apple silicon and macOS 14 or later. The app itself is in Turkish.
+**[Download the latest version](https://github.com/keremvaris/iletro-releases/releases/latest)** (the `Iletro-….dmg` file). Needs a Mac with Apple silicon and macOS 14 or later. The app follows the language of your Mac: Turkish on a Turkish Mac, English on any other. You can change it in **Settings → Appearance**. If you used Iletro before version 0.16.0 it stays in Turkish until you change it there: **Ayarlar → Görünüm ve okuma → Dil**.
 
 1. Open the `.dmg` file and drag **Iletro** to **Applications**.
 2. Open Iletro. macOS blocks it the first time, because the app is not notarized by Apple. Close the warning with **Done**; do not move the app to the Trash.
@@ -134,37 +139,42 @@ Postan, e-posta sunucunla Mac'in arasında kalır. Parolalar macOS Anahtar Zinci
 
 You do this once. Allow only a copy that you downloaded from this page. New versions are offered at the bottom right of the app.
 
-For Gmail, press **Google ile giriş yap** and allow access to your mail in the browser. Google shows a warning that it has not verified the app; go on only if the app name on that page is **Iletro**. Google lets at most 100 people use an unverified app. If it refuses, use an app password. iCloud always needs one: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text that goes to an online translation or AI service you have chosen. See the [privacy policy](https://keremvaris.github.io/iletro-releases/privacy.html).
+For Gmail, press **Sign in with Google** and allow access to your mail in the browser. Google shows a warning that it has not verified the app; go on only if the app name on that page is **Iletro**. Google lets at most 100 people use an unverified app. If it refuses, use an app password. iCloud always needs one: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text that goes to an online translation or AI service you have chosen. See the [privacy policy](https://keremvaris.github.io/iletro-releases/privacy.html).
+
+### Languages
+
+- **The app:** pick **Same as system**, **Türkçe** or **English** in **Settings → Appearance → Language**. Mail in other languages is translated into this language.
+- **A message:** from version 0.16.0 every message has a **Language** field. Pick a language and write in your own; Iletro shows the translation and sends it. In a reply the language of the other side is already picked.
 
 ### Your own tabs
 
-From version 0.10.0 you can put up to 4 tabs of your own in the inbox. Open **Ayarlar → Sekmeler** (Settings → Tabs), press **Sekme ekle**, give the tab a name and fill in the sender (**Kimden**), the recipient (**Kime**) or the subject (**Konu**). Commas separate several people or words, and one match is enough. If you fill in more than one row, all of them must match. Nothing moves on the server; if you delete the tab, its mail goes back to the two standard tabs.
+From version 0.10.0 you can put up to 4 tabs of your own in the inbox. Open **Settings → Tabs**, press **Add tab**, give the tab a name and fill in **From**, **To** or **Subject**. Commas separate several people or words, and one match is enough. If you fill in more than one row, all of them must match. Nothing moves on the server; if you delete the tab, its mail goes back to the two standard tabs.
 
 ### Meeting invitations
 
-From version 0.11.0 a meeting invitation shows a card above the message. Press **Kabul et** (accept), **Belki** (maybe) or **Reddet** (decline). The answer goes to the organizer only, by email, after 10 seconds in which you can take it back with **Geri al**. **Takvime ekle** opens the meeting in the app that opens calendar files on your Mac. The card also says when the time has changed or the meeting is cancelled.
+From version 0.11.0 a meeting invitation shows a card above the message. Press **Accept**, **Maybe** or **Decline**. The answer goes to the organizer only, by email, after 10 seconds in which you can take it back with **Undo**. **Add to Calendar** opens the meeting in the app that opens calendar files on your Mac. The card also says when the time has changed or the meeting is canceled.
 
 ### Calendar
 
-From version 0.12.0 you can see and edit your Google and iCloud calendars. Open **Takvim** (Calendar) in the menu on the left and press **Takvimi bağla** (connect the calendar) next to the account. For Google a browser page opens; tick the calendar permissions too. **Yeni toplantı** adds an event. Click an event for **Değiştir** (change) and **Sil** (delete).
+From version 0.12.0 you can see and edit your Google and iCloud calendars. Open **Calendar** in the menu on the left and press **Connect calendar** next to the account. For Google a browser page opens; tick the calendar permissions too. **New meeting** adds an event. Click an event for **Edit** and **Delete**.
 
-If you add guests, Google or iCloud sends the invitations at once, and this cannot be undone. Events made by others cannot be changed. Of a repeating event only a single day can be changed or deleted, and only with Google. Reminders are shown by your phone and calendar app, not by Iletro. A Gmail account added with an app password has to be removed and added again with **Google ile giriş yap** first.
+If you add guests, Google or iCloud sends the invitations at once, and this cannot be undone. Events made by others cannot be changed. Of a repeating event only a single day can be changed or deleted, and only with Google. Reminders are shown by your phone and calendar app, not by Iletro. A Gmail account added with an app password has to be removed and added again with **Sign in with Google** first.
 
 ### Contacts
 
-From version 0.13.0 you can see and edit your Google and iCloud contacts. People you write with are listed without connecting anything. Open **Kişiler** (Contacts) in the menu on the left and press **Rehberi bağla** (connect the address book) next to the account. For Google a browser page opens; tick the mail, calendar and contacts permissions. **+** next to the search adds a person. Open a person for **Değiştir** (change) and **Sil** (delete), or **Rehbere ekle** (add to the address book).
+From version 0.13.0 you can see and edit your Google and iCloud contacts. People you write with are listed without connecting anything. Open **Contacts** in the menu on the left and press **Connect address book** next to the account. For Google a browser page opens; tick the mail, calendar and contacts permissions. **+** next to the search adds a person. Open a person for **Edit** and **Delete**, or **Add to address book**.
 
-A change also reaches the address book on your phone. Iletro cannot bring back a deleted person. Photos, groups and address books of other IMAP accounts are not there yet. A Gmail account added with an app password has to be removed and added again with **Google ile giriş yap** first.
+A change also reaches the address book on your phone. Iletro cannot bring back a deleted person. Photos, groups and address books of other IMAP accounts are not there yet. A Gmail account added with an app password has to be removed and added again with **Sign in with Google** first.
 
 ### Notes
 
-From version 0.14.0 you can keep notes. Open **Notlar** (Notes) in the menu on the left and press **+** next to the search. A note saves itself. To put a note on a conversation, open it and press **Not** or the **O** key: the note stands above the messages, only you see it, and it is not added to a reply. **İletiye çevir** (turn into a message) opens a new message with the text of the note; sending it is up to you.
+From version 0.14.0 you can keep notes. Open **Notes** in the menu on the left and press **+** next to the search. A note saves itself. To put a note on a conversation, open it and press **Note** or the **O** key: the note stands above the messages, only you see it, and it is not added to a reply. **Make a message** opens a new message with the text of the note; sending it is up to you.
 
 Notes are on this Mac only: they do not go to your phone and there is no copy elsewhere. If you do not back up your Mac, keep important notes in another place too. Removing an account does not delete notes. Images, files and folders are not there yet.
 
 ### AI on your own Mac with Ollama
 
-From version 0.8.0 Iletro can summarise conversations, draft replies and change the tone of your text. With Ollama this runs on your Mac: no key, no fee, and the text does not leave it (except with models whose name ends in **cloud**).
+From version 0.8.0 Iletro can summarize conversations, draft replies and change the tone of your text. With Ollama this runs on your Mac: no key, no fee, and the text does not leave it (except with models whose name ends in **cloud**).
 
 1. Install and open Ollama from <https://ollama.com/download>.
 2. In **Terminal**, run this command. It downloads about 8 GB:
@@ -173,16 +183,16 @@ From version 0.8.0 Iletro can summarise conversations, draft replies and change 
    ollama pull gemma4:12b
    ```
 
-3. In Iletro open **Ayarlar → Yapay zekâ** (Settings → AI). Pick **Ollama (bu Mac'te)** as **Servis** and **gemma4:12b** as **Model**.
-4. Open a conversation and click **Özetle** (Summarise) below its title. The first answer takes longer.
+3. In Iletro open **Settings → AI**. Pick **Ollama (on this Mac)** as **Service** and **gemma4:12b** as **Model**.
+4. Open a conversation and click **Summarize** below its title. The first answer takes longer.
 
-This model uses about 15 GB of memory while it runs, so we suggest a Mac with 24 GB or more. Drafts turn out best when you first note down what you want to say. Models whose name ends in **cloud** run on Ollama's servers, not on your Mac. Claude, OpenAI, Gemini, Mistral, OpenRouter, LM Studio and custom addresses can be picked in the same place. AI makes mistakes: read a draft before you send it. Summaries are written in Turkish.
+This model uses about 15 GB of memory while it runs, so we suggest a Mac with 24 GB or more. Drafts turn out best when you first note down what you want to say. Models whose name ends in **cloud** run on Ollama's servers, not on your Mac. Claude, OpenAI, Gemini, Mistral, OpenRouter, LM Studio and custom addresses can be picked in the same place. AI makes mistakes: read a draft before you send it. Summaries are written in the language of the app.
 
 ### Search and rules in your own words
 
-From version 0.15.0 you can write a search or a rule as a sentence, once an AI service is set up in **Ayarlar → Yapay zekâ** (Settings → AI).
+From version 0.15.0 you can write a search or a rule as a sentence, once an AI service is set up in **Settings → AI**.
 
-- **Search:** type a sentence such as "invoices from Ayşe last month" into the search box and press **Yapay zekâ ile ara** (search with AI). Iletro turns it into a person, a topic and dates, which you can change.
-- **Rules:** press **Kural ekle** (add rule) in **Ayarlar → Kurallar** (Settings → Rules), write what you want into **Tarif et** (describe) and press **Kuralı hazırla** (prepare the rule). The form is filled in. The rule does nothing until you have checked and saved it.
+- **Search:** type a sentence such as "invoices from Ayşe last month" into the search box and press **Search with AI**. Iletro turns it into a person, a topic and dates, which you can change.
+- **Rules:** press **Add rule** in **Settings → Actions and rules**, write what you want into **Describe** and press **Prepare rule**. The form is filled in. The rule does nothing until you have checked and saved it.
 
 Only your sentence is sent to the service, with today's date for a search and the names of your labels for a rule. Your mail is not.
