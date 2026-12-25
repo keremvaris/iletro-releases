@@ -107,7 +107,16 @@ Sorun çıkarsa:
 - **Özet eksik**: Mac'inde çalışan modellere konuşmanın yalnız son bölümü (yaklaşık 8.000 karakter) verilir.
 - Adı **cloud** ile biten modeller Mac'inde değil, Ollama'nın sunucularında çalışır. Metin oraya gider.
 
-Yapay zekâ yanılabilir. Yazdığını göndermeden önce oku.
+### Cümleyle arama ve kural
+
+0.15.0 sürümünden itibaren aramayı ve kuralı kendi cümlenle yazabilirsin. Önce **Ayarlar → Yapay zekâ** bölümünde bir servis kurmuş olman gerekir.
+
+- **Arama:** Arama kutusuna "Ayşe'den geçen ay gelen fatura" gibi bir cümle yaz ve **Yapay zekâ ile ara**'ya bas. Iletro cümleyi kişiye, konuya ve tarihe çevirir, sonucu istediğin gibi değiştirebilirsin.
+- **Kural:** **Ayarlar → Kurallar** bölümünde **Kural ekle**'ye bas, **Tarif et** kutusuna ne istediğini yaz ve **Kuralı hazırla**'ya bas. Form dolar. Bakıp kaydedene kadar kural çalışmaz.
+
+Servise yalnızca yazdığın cümle gider; aramada bugünün tarihi, kuralda etiketlerinin adları da eklenir. Postan gitmez.
+
+Yapay zekâ yanılabilir. Yazdığını göndermeden, hazırladığı kuralı kaydetmeden önce oku.
 
 ## Gizlilik
 
@@ -168,3 +177,12 @@ From version 0.8.0 Iletro can summarise conversations, draft replies and change 
 4. Open a conversation and click **Özetle** (Summarise) below its title. The first answer takes longer.
 
 This model uses about 15 GB of memory while it runs, so we suggest a Mac with 24 GB or more. Drafts turn out best when you first note down what you want to say. Models whose name ends in **cloud** run on Ollama's servers, not on your Mac. Claude, OpenAI, Gemini, Mistral, OpenRouter, LM Studio and custom addresses can be picked in the same place. AI makes mistakes: read a draft before you send it. Summaries are written in Turkish.
+
+### Search and rules in your own words
+
+From version 0.15.0 you can write a search or a rule as a sentence, once an AI service is set up in **Ayarlar → Yapay zekâ** (Settings → AI).
+
+- **Search:** type a sentence such as "invoices from Ayşe last month" into the search box and press **Yapay zekâ ile ara** (search with AI). Iletro turns it into a person, a topic and dates, which you can change.
+- **Rules:** press **Kural ekle** (add rule) in **Ayarlar → Kurallar** (Settings → Rules), write what you want into **Tarif et** (describe) and press **Kuralı hazırla** (prepare the rule). The form is filled in. The rule does nothing until you have checked and saved it.
+
+Only your sentence is sent to the service, with today's date for a search and the names of your labels for a rule. Your mail is not.
