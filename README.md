@@ -197,9 +197,21 @@ Sorun çıkarsa:
 
 Servise yalnızca yazdığın cümle gider; aramada bugünün tarihi, kuralda etiketlerinin adları da eklenir. Postan gitmez.
 
+### Kısa yanıt önerileri
+
+0.23.0 sürümünden itibaren kısa bir yanıtı yapay zekâya yazdırıp kendin seçebilirsin. Önce **Ayarlar → Yapay zekâ** bölümünde bir servis kurmuş olman gerekir.
+
+1. Konuşmayı aç, başlığın altındaki **Yanıt öner**'e bas. Konuşmanın metni seçtiğin servise gider.
+2. En çok üç yanıttan birini seç. Metin, yanıt penceresine yazılır.
+3. Oku, istersen değiştir, **Gönder**'e bas. Sen basmadan hiçbir şey gönderilmez.
+
+Yapay zekânın bilemeyeceği yerde **[…]** yazar. Doldurmadan göndermek istersen Iletro sorar.
+
 Yapay zekâ yanılabilir. Yazdığını göndermeden, hazırladığı kuralı kaydetmeden önce oku.
 
 ## Gizlilik
+
+Uzak görseller sen izin verene kadar yüklenmez. 0.23.0 sürümünden itibaren bilinen takip servislerinin görselleri ve gözle görünmeyen görseller, izin versen de yüklenmez. Tanınmayan bir servisin normal boyuttaki görseli yakalanmaz.
 
 Postan, e-posta sunucunla Mac'in arasında kalır. Parolalar macOS Anahtar Zinciri'nde saklanır. Çeviri ya da yapay zekâ için internetteki bir servisi kendin seçersen ilgili metin o servise gider. "Bu Mac'te" seçeneklerinde metin bilgisayarından çıkmaz, adı **cloud** ile biten Ollama modelleri hariç. Uygulama yeni sürüm var mı diye GitHub'a sorar. Ayrıntılar: [gizlilik metni](https://keremvaris.github.io/iletro-releases/privacy.html#tr).
 
@@ -326,3 +338,19 @@ From version 0.15.0 you can write a search or a rule as a sentence, once an AI s
 - **Rules:** press **Add rule** in **Settings → Actions and rules**, write what you want into **Describe** and press **Prepare rule**. The form is filled in. The rule does nothing until you have checked and saved it.
 
 Only your sentence is sent to the service, with today's date for a search and the names of your labels for a rule. Your mail is not.
+
+### Short replies to choose from
+
+From version 0.23.0 AI can write a short reply for you to choose, once a service is set up in **Settings → AI**.
+
+1. Open a conversation and press **Suggest replies** below its title. The text of the conversation goes to the service you chose.
+2. Choose one of up to three replies. It is put into the reply form.
+3. Read it, change it if you like, and press **Send**. Nothing goes out before that.
+
+Where AI cannot know something it writes **[…]**. If you send without filling it in, Iletro asks first.
+
+AI can be wrong. Read what it wrote before you send it.
+
+### Tracking images
+
+Remote images are not loaded until you allow them. From version 0.23.0 images from known tracking services and images you cannot see are not loaded even then. An image of normal size from a service Iletro does not know is not caught.
