@@ -38,6 +38,25 @@ Hesap ekleyince önce son iletiler gelir. 0.19.0 sürümünden itibaren eski ile
 - Aynı yerde eski iletilerin inmesini duraklatabilirsin.
 - Büyük bir kutunun inmesi günler sürebilir. Gmail, günde 2,5 GB'ı aşan hesabı bir süreliğine kapatır.
 
+## Kendi klasörlerin
+
+0.20.0 sürümünden itibaren sunucuda açtığın klasörler ve Gmail etiketlerin sol menüde, hesabının altında görünür. Hesabın yanındaki ok klasörlerini açıp kapatır.
+
+Yalnızca bu klasörlerde duran iletiler gelen kutusuna karışmaz, aramada çıkar. İletileri bu klasörlere taşıma henüz yok.
+
+## Bildirimler ve sessiz mod
+
+0.20.0 sürümünden itibaren yeni posta ve toplantı daveti ayrı sesle gelir. **Ayarlar → Bildirimler** bölümünde sesleri dinleyip seç ya da kapat.
+
+- **Hemen sustur:** sol alttaki zile bas, **1 saat**, **Sabaha kadar** ya da **Ben açana kadar**'ı seç. Açmak için zile yeniden bas.
+- **Kendiliğinden sussun:** aynı bölümde **Gece sessiz** ya da **Toplantıdayken sessiz**'i aç. Toplantılar için takvimini bağlaman gerekir.
+
+Postan sessizken de gelir. Sessizlik bitince kaç ileti geldiğini tek bir bildirim söyler. Bildirimler yalnızca Iletro açıkken gelir.
+
+## İletiyi ek olarak gönderme
+
+0.20.0 sürümünden itibaren yazarken **İleti ekle** ile başka iletileri de ekleyebilirsin, bir seferde en çok 20. Listede sağ tıklayıp **Ek olarak ilet**'i de seçebilirsin. Bir konuşmanın en yeni iletisi `.eml` dosyası olarak eklenir. İleti sunucudan alındığı için internet gerekir.
+
 ## Diller
 
 - **Uygulamanın dili:** Iletro, Mac'in Türkçe ise Türkçe, değilse İngilizce açılır. 0.16.0'dan önce kullanıyorsan Türkçe kalır. **Ayarlar → Görünüm ve okuma → Dil** bölümünden **Sistemle aynı**, **Türkçe** ya da **English** seçebilirsin. Yabancı iletiler bu dile çevrilir.
@@ -91,6 +110,8 @@ Toplantının saati değişirse ya da toplantı iptal olursa kart bunu söyler.
 3. **Yeni toplantı** ile etkinlik ekle. Var olan bir etkinliğe tıklayınca **Değiştir** ve **Sil** çıkar.
 
 Davetli eklersen daveti Google ya da iCloud hemen gönderir, bu geri alınamaz. Başkasının açtığı etkinlikler değiştirilemez. Tekrarlanan etkinliklerde yalnızca tek bir gün değişir ya da silinir, o da yalnızca Google'da. Hatırlatmayı Iletro değil, telefonun ve takvim uygulaman gösterir. Gmail'i uygulama parolasıyla eklediysen takvim için hesabı kaldırıp **Google ile giriş yap** ile yeniden ekle.
+
+**İş arkadaşlarının takvimi:** 0.20.0 sürümünden itibaren Google takviminde **Kişi ekle**'ye basıp en çok 5 kişinin adresini yazabilirsin. Sana ya da şirketine açık olan takvimler kendi haftanın yanında görünür. Bazılarında yalnızca **Dolu** yazar. Bu etkinlikler Mac'inde saklanmaz.
 
 ## Kişiler
 
@@ -188,6 +209,20 @@ After you add an account the latest mail comes first. From version 0.19.0 older 
 
 Messages are stored on your Mac with their attachments, so they take as much space as your mailbox. In **Settings → Syncing** choose how far back to go, the daily limit for older mail, the disk space to keep free and how often to check for new mail. A shorter time does not delete mail already on your Mac. You can also pause older mail there. A large mailbox can take days, because Gmail blocks an account for a while when it goes over 2.5 GB a day.
 
+### Your own folders
+
+From version 0.20.0 the folders you made on the server and your Gmail labels appear under your account in the menu on the left. The arrow next to an account folds its folders. Mail that is only in such a folder stays out of the inbox and is found by search. Moving mail into these folders is not possible yet.
+
+### Notifications and quiet mode
+
+From version 0.20.0 new mail and meeting invitations have their own sounds. Choose them, or turn them off, in **Settings → Notifications**.
+
+Press the bell at the bottom left to go quiet for an hour, until morning, or until you turn it back on. In the same settings, **Quiet at night** and **Quiet during meetings** do this by themselves; the second needs a connected calendar. Mail still arrives, and one notification afterwards tells you how many messages came. Notifications come only while Iletro is open.
+
+### Sending a message as an attachment
+
+From version 0.20.0 **Attach message** adds other messages to the one you write, at most 20 at a time. You can also right-click in the list and choose **Forward as attachment**. The newest message of a conversation is attached as an `.eml` file. It is fetched from the server, so you need a connection.
+
 ### Languages
 
 - **The app:** pick **Same as system**, **Türkçe** or **English** in **Settings → Appearance → Language**. Mail in other languages is translated into this language.
@@ -220,6 +255,8 @@ Press **Add signature** under your account in **Settings → Accounts**. From ve
 From version 0.12.0 you can see and edit your Google and iCloud calendars. Open **Calendar** in the menu on the left and press **Connect calendar** next to the account. For Google a browser page opens; tick the calendar permissions too. **New meeting** adds an event. Click an event for **Edit** and **Delete**.
 
 If you add guests, Google or iCloud sends the invitations at once, and this cannot be undone. Events made by others cannot be changed. Of a repeating event only a single day can be changed or deleted, and only with Google. Reminders are shown by your phone and calendar app, not by Iletro. A Gmail account added with an app password has to be removed and added again with **Sign in with Google** first.
+
+**Calendars of colleagues:** from version 0.20.0 you can press **Add person** with a Google calendar and enter the addresses of up to 5 people. Calendars that are open to you or your company appear beside your own week. Some only say **Busy**. These events are not stored on your Mac.
 
 ### Contacts
 
