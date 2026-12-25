@@ -29,6 +29,15 @@ Yeni sürümler uygulamanın sağ alt köşesinde görünür. **Güncelle** deme
 
 Diğer IMAP hesapları kendi parolalarıyla eklenir.
 
+## Eski iletiler ve eşitleme
+
+Hesap ekleyince önce son iletiler gelir. 0.19.0 sürümünden itibaren eski iletiler de arka planda, en yeniden eskiye doğru iner. Listenin altında kaç ileti olduğu ve kaçının daha ineceği yazar.
+
+- İletiler ekleriyle birlikte Mac'ine iner, yani posta kutun kadar yer kaplar.
+- **Ayarlar → Eşitleme** bölümünde ne kadar eskiye gidileceğini, eski iletiler için günlük sınırı, diskte boş bırakılacak yeri ve yeni postanın ne sıklıkla denetleneceğini seç. Süreyi kısaltmak inmiş iletileri silmez.
+- Aynı yerde eski iletilerin inmesini duraklatabilirsin.
+- Büyük bir kutunun inmesi günler sürebilir. Gmail, günde 2,5 GB'ı aşan hesabı bir süreliğine kapatır.
+
 ## Diller
 
 - **Uygulamanın dili:** Iletro, Mac'in Türkçe ise Türkçe, değilse İngilizce açılır. 0.16.0'dan önce kullanıyorsan Türkçe kalır. **Ayarlar → Görünüm ve okuma → Dil** bölümünden **Sistemle aynı**, **Türkçe** ya da **English** seçebilirsin. Yabancı iletiler bu dile çevrilir.
@@ -66,6 +75,8 @@ Toplantının saati değişirse ya da toplantı iptal olursa kart bunu söyler.
 - Bağladığın takvimdeki toplantılar da listededir: Zoom, Teams, Meet ya da Webex bağlantısı ya da başka davetlisi olan etkinlikler. Güncelledikten sonra bağlantılar, takvim bir kez yeniden okununca görünür.
 - **Geçmiş** sekmesi son üç ayın toplantılarını gösterir, en yenisi en üsttedir. Reddettiklerin ve iptal edilenler listelenmez.
 - **Not ekle** ile toplantıya not yaz. Tekrarlanan toplantının her günü ayrı not alır. Notlar yalnızca bu Mac'tedir, **Notlar** sayfasında da durur.
+
+0.19.0 sürümünden itibaren, Read AI toplantı raporunu postayla gönderiyorsa özeti geçmiş toplantının altında görünür.
 
 ## İmza
 
@@ -171,6 +182,12 @@ If an update fails with "Read-only file system", or Iletro says that it can't be
 
 For Gmail, press **Sign in with Google** and allow access to your mail in the browser. Google shows a warning that it has not verified the app; go on only if the app name on that page is **Iletro**. Google lets at most 100 people use an unverified app. If it refuses, use an app password. iCloud always needs one: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text that goes to an online translation or AI service you have chosen. See the [privacy policy](https://keremvaris.github.io/iletro-releases/privacy.html).
 
+### Older mail and syncing
+
+After you add an account the latest mail comes first. From version 0.19.0 older mail downloads in the background too, newest first. Below the list you see how many messages there are and how many are still to come.
+
+Messages are stored on your Mac with their attachments, so they take as much space as your mailbox. In **Settings → Syncing** choose how far back to go, the daily limit for older mail, the disk space to keep free and how often to check for new mail. A shorter time does not delete mail already on your Mac. You can also pause older mail there. A large mailbox can take days, because Gmail blocks an account for a while when it goes over 2.5 GB a day.
+
 ### Languages
 
 - **The app:** pick **Same as system**, **Türkçe** or **English** in **Settings → Appearance → Language**. Mail in other languages is translated into this language.
@@ -187,6 +204,8 @@ From version 0.11.0 a meeting invitation shows a card above the message. Press *
 From version 0.17.0 the page **My meetings** in the menu on the left lists the meetings from your mail, the next one first. **Join** is shown for Zoom, Teams, Meet and Webex and opens the link in your browser. Messages with only a link and no time stay at the bottom for 30 days. If a row says **Sent by**, **Newer version from** or **Canceled by**, that message did not come from the organizer. If you don't know the address, ask the organizer before you join.
 
 From version 0.18.0 the meetings of your connected calendars are listed too: events with a Zoom, Teams, Meet or Webex link, or with other guests. After the update the links appear once the calendar has been read again. The **Past** tab shows the last three months, newest first, without declined and canceled ones. **Add note** puts a note on a meeting, and every day of a repeating meeting has its own. The notes stay on this Mac and are also on the **Notes** page.
+
+From version 0.19.0, if Read AI mails you its meeting reports, the summary appears below the past meeting.
 
 ### Rules
 
