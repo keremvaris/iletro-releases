@@ -61,6 +61,12 @@ Toplantının saati değişirse ya da toplantı iptal olursa kart bunu söyler.
 - Saati belli olmayan, yalnızca bağlantı içeren iletiler en altta 30 gün durur.
 - Satırda **Gönderen**, **Yenisini gönderen** ya da **İptali gönderen** yazıyorsa o iletiyi toplantıyı düzenleyen kişi göndermemiştir. Tanımadığın bir adresse katılmadan önce düzenleyene sor.
 
+0.18.0 sürümünden itibaren:
+
+- Bağladığın takvimdeki toplantılar da listededir: Zoom, Teams, Meet ya da Webex bağlantısı ya da başka davetlisi olan etkinlikler. Güncelledikten sonra bağlantılar, takvim bir kez yeniden okununca görünür.
+- **Geçmiş** sekmesi son üç ayın toplantılarını gösterir, en yenisi en üsttedir. Reddettiklerin ve iptal edilenler listelenmez.
+- **Not ekle** ile toplantıya not yaz. Tekrarlanan toplantının her günü ayrı not alır. Notlar yalnızca bu Mac'tedir, **Notlar** sayfasında da durur.
+
 ## İmza
 
 **Ayarlar → Hesaplar** bölümünde hesabının altındaki **İmza ekle**'ye bas. 0.17.0 sürümünden itibaren imzana resim ve SVG logo ekleyebilir, boyutunu kaydırarak ayarlayabilirsin.
@@ -94,6 +100,14 @@ Değişiklik telefonundaki rehbere de gider. Silinen kişiyi Iletro geri getirem
 3. **İletiye çevir**, notun metniyle yeni bir ileti açar. Göndermek sana kalır.
 
 Notlar yalnızca bu Mac'tedir: telefonuna gitmez, başka yerde kopyası yoktur. Mac'ini yedeklemiyorsan önemli notları başka yerde de sakla. Hesabı kaldırmak notları silmez. Görsel, dosya ve klasör henüz yok.
+
+## Kurallar
+
+Kurallarını **Ayarlar → Kurallar** bölümünde kurarsın. 0.18.0 sürümünden itibaren:
+
+- Bir satıra virgülle birden çok kişi ya da sözcük yazabilirsin, biri uyarsa yeter. Eskiden virgüllü yazdığın kurallar da artık böyle okunur, bir göz at.
+- **Eski iletilere uygula**, kuralı gelen kutundaki iletilere uygular. Önce kaç iletiye uyduğunu söyler. Yaptığını **Geri al** ile geri alabilirsin.
+- Bir iletiye sağ tıklayıp **Bu gönderenden kural oluştur**'u seç, form adresle dolu açılır.
 
 ## Yapay zekâ
 
@@ -130,7 +144,7 @@ Sorun çıkarsa:
 
 0.15.0 sürümünden itibaren aramayı ve kuralı kendi cümlenle yazabilirsin. Önce **Ayarlar → Yapay zekâ** bölümünde bir servis kurmuş olman gerekir.
 
-- **Arama:** Arama kutusuna "Ayşe'den geçen ay gelen fatura" gibi bir cümle yaz ve **Yapay zekâ ile ara**'ya bas. Iletro cümleyi kişiye, konuya ve tarihe çevirir, sonucu istediğin gibi değiştirebilirsin.
+- **Arama:** Arama kutusuna "Ayşe'den geçen ay gelen fatura" gibi bir cümle yaz ve **Yapay zekâ ile ara**'ya bas. Iletro cümleyi kişiye, konuya ve tarihe çevirir, sonucu istediğin gibi değiştirebilirsin. 0.18.0 sürümünden itibaren konuya yakın iletiler de altta, **Yakın anlamlılar** başlığında çıkar.
 - **Kural:** **Ayarlar → Kurallar** bölümünde **Kural ekle**'ye bas, **Tarif et** kutusuna ne istediğini yaz ve **Kuralı hazırla**'ya bas. Form dolar. Bakıp kaydedene kadar kural çalışmaz.
 
 Servise yalnızca yazdığın cümle gider; aramada bugünün tarihi, kuralda etiketlerinin adları da eklenir. Postan gitmez.
@@ -171,6 +185,12 @@ From version 0.10.0 you can put up to 4 tabs of your own in the inbox. Open **Se
 From version 0.11.0 a meeting invitation shows a card above the message. Press **Accept**, **Maybe** or **Decline**. The answer goes to the organizer only, by email, after 10 seconds in which you can take it back with **Undo**. **Add to Calendar** opens the meeting in the app that opens calendar files on your Mac. The card also says when the time has changed or the meeting is canceled.
 
 From version 0.17.0 the page **My meetings** in the menu on the left lists the meetings from your mail, the next one first. **Join** is shown for Zoom, Teams, Meet and Webex and opens the link in your browser. Messages with only a link and no time stay at the bottom for 30 days. If a row says **Sent by**, **Newer version from** or **Canceled by**, that message did not come from the organizer. If you don't know the address, ask the organizer before you join.
+
+From version 0.18.0 the meetings of your connected calendars are listed too: events with a Zoom, Teams, Meet or Webex link, or with other guests. After the update the links appear once the calendar has been read again. The **Past** tab shows the last three months, newest first, without declined and canceled ones. **Add note** puts a note on a meeting, and every day of a repeating meeting has its own. The notes stay on this Mac and are also on the **Notes** page.
+
+### Rules
+
+From version 0.18.0 a row of a rule can have several people or words separated by commas; any one is enough. Rules you wrote with a comma before are now read this way too, so have a look at them. **Apply to old messages** uses a rule on the messages in your inbox: it first says how many fit, and **Undo** takes it back. Right-click a message and choose **Create a rule for this sender** to open the form with the address filled in.
 
 ### Signature
 
@@ -214,7 +234,7 @@ This model uses about 15 GB of memory while it runs, so we suggest a Mac with 24
 
 From version 0.15.0 you can write a search or a rule as a sentence, once an AI service is set up in **Settings → AI**.
 
-- **Search:** type a sentence such as "invoices from Ayşe last month" into the search box and press **Search with AI**. Iletro turns it into a person, a topic and dates, which you can change.
+- **Search:** type a sentence such as "invoices from Ayşe last month" into the search box and press **Search with AI**. Iletro turns it into a person, a topic and dates, which you can change. From version 0.18.0 related messages are shown below, under **Related**.
 - **Rules:** press **Add rule** in **Settings → Actions and rules**, write what you want into **Describe** and press **Prepare rule**. The form is filled in. The rule does nothing until you have checked and saved it.
 
 Only your sentence is sent to the service, with today's date for a search and the names of your labels for a rule. Your mail is not.
