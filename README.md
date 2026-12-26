@@ -67,6 +67,15 @@ Yalnızca bu klasörlerde duran iletiler gelen kutusuna karışmaz, aramada çı
 
 Postan sessizken de gelir. Sessizlik bitince kaç ileti geldiğini tek bir bildirim söyler. Bildirimler yalnızca Iletro açıkken gelir.
 
+### Kapını çalan karakterler
+
+0.29.0 sürümünden itibaren yeni posta gelince bir kedi, büyücü ya da robot ekranın köşesine çıkıp üç kez vurabilir. **Ayarlar → Bildirimler → Kapını çalsın** bölümünden seç. Başta kapalıdır.
+
+- Adınla selam verir ve yalnızca yeni iletin olduğunu söyler. Kimin ne yazdığını göstermez. macOS'in kendi bildirimi ayrıdır: ekranını paylaşırken görünmesini istemiyorsan **Sistem Ayarları → Bildirimler**'den kapat.
+- **Selamlar** listesini değiştirebilir, silebilir, yenisini ekleyebilirsin. Her selamın saatini seç: her zaman, sabah, gündüz ya da akşam.
+- **Sana nasıl seslensin** kutusunda adını değiştir. Boş bırakırsan adını söylemez.
+- Üstüne tıklayınca ileti açılır. Sessiz modda çıkmaz.
+
 ## Aldatıcı bağlantılar, giriş kodları ve hatırlatma
 
 Bunlar 0.28.0 sürümünden itibaren var.
@@ -77,13 +86,25 @@ Bunlar 0.28.0 sürümünden itibaren var.
 
 Bağlantılara ve kodlara senin Mac'inde bakılır, bunun için hiçbir yere bir şey gönderilmez.
 
+## Abonelikler
+
+0.29.0 sürümünden itibaren soldaki **Abonelikler** sayfası son 90 günde sana bülten gönderenleri gösterir. En az okudukların başta durur.
+
+- **Çık:** abonelikten çıkar. Gönderene göre Iletro isteği kendisi iletir, çıkış sayfasını açar ya da göndermen için bir ileti hazırlar.
+- **Hepsini arşivle:** o gönderenden gelmiş iletileri arşive taşır.
+- **Yenileri çöpe taşı:** bundan sonra gelenler çöp kutusuna gider. **Ayarlar → İşlemler ve kurallar** bölümünden geri alabilirsin.
+- **Kalsın:** göndereni listeden gizler.
+
+Çıktığın halde göndermeyi sürdüren olursa **Hâlâ gönderiyor** yazar.
+
 ## İletiyi ek olarak gönderme
 
 0.20.0 sürümünden itibaren yazarken **İleti ekle** ile başka iletileri de ekleyebilirsin, bir seferde en çok 20. Listede sağ tıklayıp **Ek olarak ilet**'i de seçebilirsin. Bir konuşmanın en yeni iletisi `.eml` dosyası olarak eklenir. İleti sunucudan alındığı için internet gerekir.
 
 ## Diller
 
-- **Uygulamanın dili:** Iletro, Mac'in Türkçe ise Türkçe, değilse İngilizce açılır. 0.16.0'dan önce kullanıyorsan Türkçe kalır. **Ayarlar → Görünüm ve okuma → Dil** bölümünden **Sistemle aynı**, **Türkçe** ya da **English** seçebilirsin. Yabancı iletiler bu dile çevrilir.
+- **Uygulamanın dili:** Iletro, Mac'in Türkçe ise Türkçe, değilse İngilizce açılır. 0.16.0'dan önce kullanıyorsan Türkçe kalır. **Ayarlar → Dil ve çeviri** bölümünden **Sistemle aynı**, **Türkçe** ya da **English** seçebilirsin.
+- **Çevirinin dili:** yabancı iletiler uygulamanın diline çevrilir. 0.29.0 sürümünden itibaren aynı bölümdeki **Şu dile çevir** ile başka bir dil seçebilirsin.
 - **Yazdığın iletinin dili:** 0.16.0 sürümünden itibaren yazma penceresinde **Dil** satırı var. Bir dil seç, kendi dilinde yaz; Iletro çeviriyi gösterir ve o dilde gönderir. Yanıtta karşı tarafın dili seçili gelir.
 
 ## Renkler
@@ -200,7 +221,7 @@ Bu model çalışırken 15 GB kadar bellek kullanır, bu yüzden 24 GB veya üst
 
 Yanıt taslağında en iyi sonucu, önce ne demek istediğini birkaç sözcükle yazınca alırsın: "15:00 olmaz, 16:30 olsun" gibi.
 
-Çeviriyi de Ollama yapsın istersen **Ayarlar → Çeviri** bölümünde **Yapay zekâ**'yı seç.
+Çeviriyi de Ollama yapsın istersen **Ayarlar → Dil ve çeviri** bölümünde **Yapay zekâ**'yı seç.
 
 Sorun çıkarsa:
 
@@ -282,6 +303,19 @@ From version 0.20.0 new mail and meeting invitations have their own sounds. Choo
 
 Press the bell at the bottom left to go quiet for an hour, until morning, or until you turn it back on. In the same settings, **Quiet at night** and **Quiet during meetings** do this by themselves; the second needs a connected calendar. Mail still arrives, and one notification afterwards tells you how many messages came. Notifications come only while Iletro is open.
 
+### A character that knocks
+
+From version 0.29.0 a cat, a wizard or a robot can come up in the corner of the screen when new mail arrives, and knock three times. Choose one in **Settings → Notifications → Knock on the screen**. It is off at first.
+
+- It greets you by name and says only that you have new mail, not who wrote or what. The notification of macOS is separate: if it should not show while you share your screen, turn it off in **System Settings → Notifications**.
+- Change, delete or add **Greetings**, and choose when each one fits: always, morning, afternoon or evening.
+- Under **What it calls you** you can change your name, or leave it empty.
+- Click it to open the message. It stays away in quiet mode.
+
+### Subscriptions
+
+From version 0.29.0 the **Subscriptions** page on the left lists everyone who sent you newsletters in the last 90 days, the least read first. **Unsubscribe** sends the request, opens the page of the sender or prepares a message for you to send. **Archive all** archives what has come, **Move new mail to the trash** deals with what will come, and **Keep** hides the sender from the list. **Still sending** marks those who go on after you have left.
+
 ### Links that lie, sign-in codes and reminders
 
 From version 0.28.0:
@@ -298,7 +332,8 @@ From version 0.20.0 **Attach message** adds other messages to the one you write,
 
 ### Languages
 
-- **The app:** pick **Same as system**, **Türkçe** or **English** in **Settings → Appearance → Language**. Mail in other languages is translated into this language.
+- **The app:** pick **Same as system**, **Türkçe** or **English** in **Settings → Language and translation**.
+- **Translations:** mail in other languages is translated into the language of the app. From version 0.29.0 you can choose another one there with **Translate into**.
 - **A message:** from version 0.16.0 every message has a **Language** field. Pick a language and write in your own; Iletro shows the translation and sends it. In a reply the language of the other side is already picked.
 
 ### Colors
