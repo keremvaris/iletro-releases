@@ -22,6 +22,8 @@ Yeni sürümler uygulamanın sağ alt köşesinde görünür. **Güncelle** deme
 
 **Gmail:** **Google ile giriş yap**'a bas, açılan tarayıcı sayfasında hesabını seç ve posta iznini onayla. Google, Iletro'yu henüz incelemediği için "Google bu uygulamayı doğrulamadı" uyarısı gösterir. Sayfadaki uygulama adı **Iletro** değilse devam etme. Doğrulanmamış uygulamalara Google en fazla 100 kişi için izin verir. Giriş kabul edilmezse aşağıdaki uygulama parolasını kullan.
 
+**Hotmail, Outlook.com ve Microsoft 365:** 0.27.0 sürümünden itibaren **Outlook**'u seçip **Microsoft ile giriş yap**'a bas. Açılan sayfada giriş yap ve izin ver. Sayfadaki uygulama adı **Iletro** değilse devam etme. Posta sunucusu izni kabul etmezse outlook.com'da **Ayarlar → Posta → İletme ve IMAP**'ten IMAP'i aç ve yeniden dene. İş ve okul hesaplarında kurumunun yöneticisinin Iletro'ya izin vermesi gerekebilir. Microsoft takvimi ve rehberi henüz yok.
+
 **iCloud** (ve istersen Gmail) normal parolan yerine bir **uygulama parolası** ister. Önce iki adımlı doğrulama açık olmalı.
 
 - Gmail: <https://myaccount.google.com/apppasswords>
@@ -234,7 +236,11 @@ You do this once. Allow only a copy that you downloaded from this page. New vers
 
 If an update fails with "Read-only file system", or Iletro says that it can't be updated from here, it was not opened from the Applications folder. Quit Iletro, drag it to **Applications** in Finder and open it from there. Your accounts and settings stay.
 
-For Gmail, press **Sign in with Google** and allow access to your mail in the browser. Google shows a warning that it has not verified the app; go on only if the app name on that page is **Iletro**. Google lets at most 100 people use an unverified app. If it refuses, use an app password. iCloud always needs one: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text that goes to an online translation or AI service you have chosen. See the [privacy policy](https://keremvaris.github.io/iletro-releases/privacy.html).
+For Gmail, press **Sign in with Google** and allow access to your mail in the browser. Google shows a warning that it has not verified the app; go on only if the app name on that page is **Iletro**. Google lets at most 100 people use an unverified app. If it refuses, use an app password.
+
+For Hotmail, Outlook.com and Microsoft 365, from version 0.27.0, choose **Outlook** and press **Sign in with Microsoft**. Sign in on the page that opens and allow access. Go on only if the app name on that page is **Iletro**. If the mail server rejects the permission, turn on IMAP at outlook.com under **Settings → Mail → Forwarding and IMAP** and try again. For a work or school account, the administrator of your organisation may have to allow Iletro. Microsoft calendars and address books are not there yet.
+
+iCloud always needs an app password: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text that goes to an online translation or AI service you have chosen. See the [privacy policy](https://keremvaris.github.io/iletro-releases/privacy.html).
 
 ### Older mail and syncing
 
