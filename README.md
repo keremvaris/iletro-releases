@@ -67,6 +67,16 @@ Yalnızca bu klasörlerde duran iletiler gelen kutusuna karışmaz, aramada çı
 
 Postan sessizken de gelir. Sessizlik bitince kaç ileti geldiğini tek bir bildirim söyler. Bildirimler yalnızca Iletro açıkken gelir.
 
+## Aldatıcı bağlantılar, giriş kodları ve hatırlatma
+
+Bunlar 0.28.0 sürümünden itibaren var.
+
+- **Aldatıcı bağlantı:** bir bağlantı `yourbank.com` yazıp başka bir siteye götürüyorsa Iletro açmadan önce sorar ve gittiği yeri gösterir. Güvendiğin bir gönderen için **Bu gönderende bu adres için bir daha sorma**'yı işaretle. Resim içine yazılmış bir adresi ya da bağlantının yanına yazılmış bir adı fark edemez: uyarı çıkmaması, bağlantının güvenli olduğu anlamına gelmez.
+- **Giriş kodu:** doğrulama kodu gelince listede ve iletinin üstünde bir düğme çıkar. Tıklayınca kod kopyalanır. Düğme, ileti geldikten 15 dakika sonra kaybolur. Hangi sayının kod olduğu belli değilse düğme çıkmaz.
+- **Yanıt gelmezse hatırlat:** yazarken **Sonra gönder** menüsünden **1 gün**, **3 gün** ya da **1 hafta** seç. Bu seçim **Gönder** için de geçerlidir. Gönderdiğin bir iletide aynı seçim konuşmanın üstünde durur. Süre dolunca yanıt gelmemişse bildirim gelir ve konuşma **Yanıt bekleyenler**'in başına geçer. Hatırlatma yalnızca o Mac'te ve Iletro açıkken çalışır.
+
+Bağlantılara ve kodlara senin Mac'inde bakılır, bunun için hiçbir yere bir şey gönderilmez.
+
 ## İletiyi ek olarak gönderme
 
 0.20.0 sürümünden itibaren yazarken **İleti ekle** ile başka iletileri de ekleyebilirsin, bir seferde en çok 20. Listede sağ tıklayıp **Ek olarak ilet**'i de seçebilirsin. Bir konuşmanın en yeni iletisi `.eml` dosyası olarak eklenir. İleti sunucudan alındığı için internet gerekir.
@@ -75,6 +85,10 @@ Postan sessizken de gelir. Sessizlik bitince kaç ileti geldiğini tek bir bildi
 
 - **Uygulamanın dili:** Iletro, Mac'in Türkçe ise Türkçe, değilse İngilizce açılır. 0.16.0'dan önce kullanıyorsan Türkçe kalır. **Ayarlar → Görünüm ve okuma → Dil** bölümünden **Sistemle aynı**, **Türkçe** ya da **English** seçebilirsin. Yabancı iletiler bu dile çevrilir.
 - **Yazdığın iletinin dili:** 0.16.0 sürümünden itibaren yazma penceresinde **Dil** satırı var. Bir dil seç, kendi dilinde yaz; Iletro çeviriyi gösterir ve o dilde gönderir. Yanıtta karşı tarafın dili seçili gelir.
+
+## Renkler
+
+**Ayarlar → Görünüm ve okuma** bölümünde açık ya da koyu temayı seç. 0.28.0 sürümünden itibaren düğmelerin ve seçili satırların rengini de altı renkten seçebilirsin.
 
 ## Kendi sekmelerin
 
@@ -268,6 +282,16 @@ From version 0.20.0 new mail and meeting invitations have their own sounds. Choo
 
 Press the bell at the bottom left to go quiet for an hour, until morning, or until you turn it back on. In the same settings, **Quiet at night** and **Quiet during meetings** do this by themselves; the second needs a connected calendar. Mail still arrives, and one notification afterwards tells you how many messages came. Notifications come only while Iletro is open.
 
+### Links that lie, sign-in codes and reminders
+
+From version 0.28.0:
+
+- **Links that lie:** when a link says `yourbank.com` but leads to another site, Iletro asks before opening it and shows where it goes. For a sender you trust, tick **Don't ask again for this address from this sender**. It cannot see an address inside a picture or a name written beside the link, so no warning does not mean that a link is safe.
+- **Sign-in codes:** when a verification code arrives, a button in the list and above the message copies it. It disappears 15 minutes after the message came. When it is not clear which number is the code, there is no button.
+- **Remind me if nobody replies:** choose **1 day**, **3 days** or **1 week** in the **Send later** menu while writing; it also applies to **Send**. For mail already sent, the same choice is above the conversation. If no reply has come by then, you get a notification and the conversation moves to the top of **Waiting for reply**. Reminders work only on that Mac, while Iletro is open.
+
+Links and codes are checked on your Mac. Nothing is sent anywhere for this.
+
 ### Sending a message as an attachment
 
 From version 0.20.0 **Attach message** adds other messages to the one you write, at most 20 at a time. You can also right-click in the list and choose **Forward as attachment**. The newest message of a conversation is attached as an `.eml` file. It is fetched from the server, so you need a connection.
@@ -276,6 +300,10 @@ From version 0.20.0 **Attach message** adds other messages to the one you write,
 
 - **The app:** pick **Same as system**, **Türkçe** or **English** in **Settings → Appearance → Language**. Mail in other languages is translated into this language.
 - **A message:** from version 0.16.0 every message has a **Language** field. Pick a language and write in your own; Iletro shows the translation and sends it. In a reply the language of the other side is already picked.
+
+### Colors
+
+Choose the light or dark theme in **Settings → Appearance**. From version 0.28.0 you can also pick the color of buttons and selected rows from six colors.
 
 ### Your own tabs
 
