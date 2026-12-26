@@ -31,6 +31,10 @@ Yeni sürümler uygulamanın sağ alt köşesinde görünür. **Güncelle** deme
 
 Diğer IMAP hesapları kendi parolalarıyla eklenir.
 
+## Bugün
+
+0.30.0 sürümünden itibaren sol menünün başındaki **Bugün** sayfası, o gün senden ne beklendiğini tek yerde gösterir: sıradaki toplantın, yanıt bekleyen davetler, yanıt gelmeyen iletilerin, bugün geri gelecek ertelenenler ve önemli okunmamışlar. Takvimini bağladıysan günün programı sağda durur.
+
 ## Eski iletiler ve eşitleme
 
 Hesap ekleyince önce son iletiler gelir. 0.19.0 sürümünden itibaren eski iletiler de arka planda, en yeniden eskiye doğru iner. Listenin altında kaç ileti olduğu ve kaçının daha ineceği yazar.
@@ -96,6 +100,23 @@ Bağlantılara ve kodlara senin Mac'inde bakılır, bunun için hiçbir yere bir
 - **Kalsın:** göndereni listeden gizler.
 
 Çıktığın halde göndermeyi sürdüren olursa **Hâlâ gönderiyor** yazar.
+
+## Reklamları ve bildirimleri temizleme
+
+0.30.0 sürümünden itibaren bir cümleyle toplu temizlik yapabilirsin. Bunun için **Ayarlar → Yapay zekâ** bölümünde bir servis kurmuş olman gerekir.
+
+1. Arama kutusuna "6 aydan eski reklamları sil" ya da "LinkedIn'den gelenleri okundu yap" gibi bir cümle yaz, **Enter**'a bas.
+2. Bulunanlar gönderene göre listelenir. Bir gönderene tıklayınca iletileri sağda açılır.
+3. Kalmasını istediklerinin işaretini kaldır, sonra üstteki düğmeye bas. Sen basmadan hiçbir şey silinmez.
+
+Silinenler çöp kutusuna gider, **Geri al** hepsini geri getirir. Yapay zekâ kurmadan da olur: **⌘K**'ya basıp **Reklamları temizle** ya da **Sosyal medya bildirimlerini temizle** yaz.
+
+- Ekli ya da yanıtladığın toplu gönderiler listelenmez. Yıldızlı, sabitlenmiş, etiketli ve notlu iletiler de listelenmez.
+- Gönderen adıyla temizlerken kişilerden gelenler listelenir ama işaretsiz durur.
+- Çoğunu okuduğun gönderenler işaretsiz gelir.
+- "NYT hariç" ya da "okuduklarımı" gibi ayrımları yapamaz. Böyle bir cümlede liste açmaz, daha basit yazmanı ister.
+- Iletro reklamı bültenden ayıramaz. Eki olmayan bir fatura ya da kargo bildirimi de listeye düşebilir, basmadan önce göz at.
+- Servise yalnızca yazdığın cümle ve tarihler gider. Hangi iletinin listeleneceğine Mac'in karar verir.
 
 ## İletiyi ek olarak gönderme
 
@@ -277,6 +298,10 @@ For Hotmail, Outlook.com and Microsoft 365, from version 0.27.0, choose **Outloo
 
 iCloud always needs an app password: [Google](https://myaccount.google.com/apppasswords), [Apple](https://account.apple.com). Passwords are kept in the macOS Keychain. Mail stays between your mail server and your Mac, except text that goes to an online translation or AI service you have chosen. See the [privacy policy](https://keremvaris.github.io/iletro-releases/privacy.html).
 
+### Today
+
+From version 0.30.0 the **Today** page at the top of the side menu shows what needs you: your next meeting, invitations to answer, mail that nobody has answered, snoozed messages that return today, and important unread messages. With a calendar connected, the plan of the day is on the right.
+
 ### Older mail and syncing
 
 After you add an account the latest mail comes first. From version 0.19.0 older mail downloads in the background too, newest first. Below the list you see how many messages there are and how many are still to come.
@@ -315,6 +340,12 @@ From version 0.29.0 a cat, a wizard or a robot can come up in the corner of the 
 ### Subscriptions
 
 From version 0.29.0 the **Subscriptions** page on the left lists everyone who sent you newsletters in the last 90 days, the least read first. **Unsubscribe** sends the request, opens the page of the sender or prepares a message for you to send. **Archive all** archives what has come, **Move new mail to the trash** deals with what will come, and **Keep** hides the sender from the list. **Still sending** marks those who go on after you have left.
+
+### Cleaning up ads and notifications
+
+From version 0.30.0 one sentence can clean up many messages, once an AI service is set up in **Settings → AI**. Type something like "delete ads older than 6 months" or "mark everything from LinkedIn as read" into the search box and press **Enter**. The messages are listed by sender. Click a sender to see them, untick the ones to keep, then press the button at the top. Nothing happens before that. Deleted mail goes to the trash, and **Undo** brings all of it back.
+
+Without AI, press **⌘K** and choose **Clean up ads** or **Clean up social media mail**. Mass mail with an attachment, or that you have answered, is not listed. Mail from people is listed only when you name a sender or a date, and starts unticked. Starred, pinned, labelled and noted messages are never listed. Senders you mostly read start unticked. Iletro cannot tell an ad from a newsletter, and a bill or parcel notice without an attachment may be listed, so look before you press. It cannot follow exceptions such as "except NYT" and asks for a simpler sentence instead. Only your sentence and dates are sent to the service. Your Mac picks the mail.
 
 ### Links that lie, sign-in codes and reminders
 
